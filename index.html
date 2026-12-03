@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kridhakorn Kachenchai — Work & Capability Architect</title>
+<meta name="description" content="นสพ. กฤดากร คเชนทร์ชัย ช่วยทีม HR ออกแบบงาน บทบาท และทักษะใหม่สำหรับยุค AI">
+<link rel="preload" as="image" href="assets/hero-room.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif:ital,wght@0,600;1,500&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, precise, editorial — a decoder's field journal for HR leaders
+   IDEA   a patient journey: 6 stops from "who is this" to "let's work together"
+   PICTURE flowing ink in water behind every page (seekable 24 s loop), real stage photos
+   COLOUR approved theme: warm paper, ink, one vermilion accent; night pages for the tools
+   TYPE   Noto Serif Thai titles, IBM Plex Sans Thai body, Plex Mono for small labels   */
+:root{
+  --paper:#f2ede3; --paper-2:#e8e1d2; --card:#f8f5ee;
+  --ink:#17150f; --ink-2:#3d3930; --mute:#746c5e; --rule:#d5cbb7;
+  --red:#c4361c; --red-deep:#9e2a15; --red-soft:#f3dbd1; --red-on-dark:#f2a48c;
+  --night:#14130f; --night-2:#1e1c17; --night-rule:#3a362d; --on-night:#efe9dc; --on-night-mute:#a69f90;
+  --serif:"Noto Serif","Noto Serif Thai",Georgia,serif;
+  --sans:"IBM Plex Sans Thai",system-ui,sans-serif;
+  --mono:"IBM Plex Mono","IBM Plex Sans Thai",ui-monospace,monospace;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;overflow-x:clip;transition:color .6s}
+body[data-tone=night]{background:var(--night);color:var(--on-night)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+[data-tone=night] :focus-visible{outline-color:var(--red-on-dark)}
+[tabindex="-1"]:focus{outline:none}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--ink);color:var(--paper);padding:10px 16px;text-decoration:none}
+.skip:focus{top:12px}
+#fluid{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em}
+.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.05em;color:var(--red);display:flex;gap:12px;align-items:center}
+.kicker::before{content:"";width:24px;height:1px;background:currentColor}
+[data-tone=night] .kicker{color:var(--red-on-dark)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.22;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,52px);margin:16px 0 20px}
+h3{font-size:24px}
+em{font-style:normal;color:var(--red)}
+[data-tone=night] em{color:var(--red-on-dark)}
+.lede{font-size:19px;color:var(--ink-2);max-width:62ch}
+[data-tone=night] .lede{color:#d3ccbd}
+.sec{padding:96px 0}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ===== top bar + journey rail ===== */
+.top{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(242,237,227,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);transition:background .6s,border-color .6s,color .6s}
+[data-tone=night] .top{background:rgba(20,19,15,.86);border-color:var(--night-rule);color:var(--on-night)}
+.top .wrap{display:flex;align-items:center;gap:22px;height:68px}
+.brand{text-decoration:none;line-height:1.15;flex:none}
+.brand b{font-family:var(--serif);font-weight:600;font-size:16.5px;display:block}
+.brand span{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;opacity:.72}
+.rail{flex:1;display:flex;list-style:none;position:relative;margin:0 6px}
+.rail::before{content:"";position:absolute;left:12px;right:12px;top:13px;height:1px;background:var(--rule)}
+[data-tone=night] .rail::before{background:var(--night-rule)}
+.rail .fill{position:absolute;left:12px;top:13px;height:2px;margin-top:-.5px;background:var(--red);transition:width .7s cubic-bezier(.2,.7,.2,1)}
+[data-tone=night] .rail .fill{background:var(--red-on-dark)}
+.rail li{flex:1;position:relative;z-index:1}
+.rail a{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-decoration:none;padding:2px 4px;min-height:44px}
+.rail .dot{width:26px;height:26px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-size:11px;color:var(--mute);transition:.3s}
+[data-tone=night] .rail .dot{background:var(--night);border-color:var(--night-rule);color:var(--on-night-mute)}
+.rail .lbl{font-size:12.5px;line-height:1.2;color:var(--ink-2);white-space:nowrap}
+[data-tone=night] .rail .lbl{color:var(--on-night-mute)}
+.rail a.seen .dot{border-color:var(--red);color:var(--red)}
+[data-tone=night] .rail a.seen .dot{border-color:var(--red-on-dark);color:var(--red-on-dark)}
+.rail a[aria-current=page] .dot{background:var(--red);border-color:var(--red);color:#fff;transform:scale(1.08)}
+[data-tone=night] .rail a[aria-current=page] .dot{background:var(--red-on-dark);border-color:var(--red-on-dark);color:var(--night)}
+.rail a[aria-current=page] .lbl{color:inherit;font-weight:600}
+.rail a:hover .dot{border-color:currentColor}
+.tools{display:flex;gap:8px;flex:none}
+.ib{min-width:44px;height:44px;border:1px solid var(--rule);border-radius:2px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;font-size:13.5px}
+[data-tone=night] .ib{border-color:var(--night-rule)}
+.ib:hover{border-color:currentColor}
+.ib svg{width:16px;height:16px}
+.menu-b{display:none}
+@media (max-width:1060px){.rail .lbl{display:none}.rail a{align-items:center}}
+@media (max-width:760px){.rail{display:none}.menu-b{display:inline-flex}.top .wrap{justify-content:space-between}}
+.sheet{position:fixed;inset:68px 0 auto 0;z-index:79;background:var(--paper);border-bottom:1px solid var(--rule);padding:10px 20px 20px;display:none;box-shadow:0 30px 40px -30px rgba(0,0,0,.4)}
+[data-tone=night] .sheet{background:var(--night);border-color:var(--night-rule)}
+.sheet.open{display:block}
+.sheet ol{list-style:none}
+.sheet a{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule);text-decoration:none;min-height:48px}
+[data-tone=night] .sheet a{border-color:var(--night-rule)}
+.sheet a[aria-current=page]{color:var(--red)}
+[data-tone=night] .sheet a[aria-current=page]{color:var(--red-on-dark)}
+.sheet small{display:block;font-size:13px;opacity:.75}
+
+/* ===== pages ===== */
+main{padding-top:68px;min-height:100vh}
+.page{display:none}
+.page.on{display:block;animation:pin .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes pin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.phead{padding:76px 0 8px}
+.stop{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--mute);border:1px solid var(--rule);padding:6px 12px;border-radius:99px;background:rgba(248,245,238,.7)}
+[data-tone=night] .stop{color:var(--on-night-mute);border-color:var(--night-rule);background:rgba(30,28,23,.7)}
+.stop b{color:var(--red);font-weight:500}
+[data-tone=night] .stop b{color:var(--red-on-dark)}
+.phead h1{font-size:clamp(36px,5.2vw,68px);margin:22px 0 18px;max-width:18ch;line-height:1.16}
+.get{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:20px;font-size:15px;color:var(--ink-2)}
+[data-tone=night] .get{color:#d3ccbd}
+.get span::before{content:"✓";color:var(--red);margin-right:8px;font-weight:600}
+[data-tone=night] .get span::before{color:var(--red-on-dark)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:13px 22px;min-height:48px;font-size:15.5px;font-weight:500;border-radius:2px;border:1px solid currentColor;transition:.25s}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn.solid:hover{background:var(--red-deep);border-color:var(--red-deep)}
+.btn.line:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+[data-tone=night] .btn.line:hover{background:var(--on-night);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* next-stop card */
+.next{margin:40px 0 90px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:30px 34px;border:1px solid var(--ink);background:var(--card);text-decoration:none;transition:.3s;position:relative;overflow:hidden}
+.next:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(23,21,15,.45)}
+[data-tone=night] .next{background:var(--night-2);border-color:var(--on-night-mute)}
+.next .n{font-family:var(--serif);font-size:56px;line-height:1;color:var(--red)}
+[data-tone=night] .next .n{color:var(--red-on-dark)}
+.next .mono{color:var(--ink-2)}
+[data-tone=night] .next .mono{color:var(--on-night-mute)}
+.next b{font-family:var(--serif);font-size:26px;display:block;line-height:1.3;margin:2px 0}
+.next p{font-size:15.5px;color:var(--ink-2)}
+[data-tone=night] .next p{color:#d3ccbd}
+.next .go{font-size:28px;color:var(--red);transition:transform .3s}
+[data-tone=night] .next .go{color:var(--red-on-dark)}
+.next:hover .go{transform:translateX(6px)}
+.prev{display:inline-block;margin-top:-60px;margin-bottom:80px;font-size:14.5px;color:var(--ink-2);min-height:44px;padding:10px 0}
+[data-tone=night] .prev{color:var(--on-night-mute)}
+@media (max-width:640px){.next{grid-template-columns:1fr;gap:10px;padding:24px}.next .go{display:none}}
+
+/* ===== HOME ===== */
+.hero{position:relative;padding:72px 0 40px;overflow:hidden}
+.hero .photo{position:absolute;right:0;top:0;bottom:0;width:min(62vw,900px);z-index:-1}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:grayscale(1) contrast(1.05);opacity:.5;mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 45%);mask-image:linear-gradient(90deg,transparent 0%,#000 45%)}
+.hero h1{font-size:clamp(40px,6vw,82px);line-height:1.14;max-width:16ch;margin:22px 0 24px}
+.hero .en{font-family:var(--serif);font-style:italic;font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);max-width:44ch;margin-bottom:28px}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin-bottom:34px}
+.who b{font-family:var(--serif);font-size:20px}
+.who span{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.hcap{margin-top:40px;color:var(--ink-2)}
+@media (max-width:760px){.hero .photo{width:100%;opacity:.7}.hero .photo img{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 60%);mask-image:linear-gradient(180deg,transparent 0%,#000 60%);opacity:.22}}
+
+.proof{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:rgba(242,237,227,.82)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pf{padding:32px 22px 28px;border-left:1px solid var(--rule)}
+.pf:first-child{border-left:0;padding-left:0}
+.pf .n{font-family:var(--serif);font-size:clamp(40px,4.4vw,58px);font-weight:600;line-height:1}
+.pf .n small{font-size:.5em;color:var(--red)}
+.pf p{font-size:14.5px;color:var(--ink-2);margin-top:10px;max-width:24ch;line-height:1.55}
+@media (max-width:820px){.proof .wrap{grid-template-columns:1fr 1fr}.pf{border-left:0;padding:24px 0;border-top:1px solid var(--rule)}.pf:nth-child(-n+2){border-top:0}.pf:nth-child(even){padding-left:18px;border-left:1px solid var(--rule)}}
+
+.map-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.map{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px;position:relative}
+.map::before{content:"";position:absolute;left:24px;right:24px;top:24px;height:2px;background:repeating-linear-gradient(90deg,var(--red) 0 10px,transparent 10px 20px);background-size:40px 2px;animation:flow 2.4s linear infinite;opacity:.7}
+@keyframes flow{to{background-position:40px 0}}
+.map a{display:flex;flex-direction:column;gap:8px;text-decoration:none;height:100%}
+.map .pin{width:48px;height:48px;border-radius:50%;background:var(--paper);border:2px solid var(--red);display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:var(--red);position:relative;z-index:1;transition:.3s}
+.map a:hover .pin,.map a:focus-visible .pin{background:var(--red);color:#fff}
+.map .card{background:var(--card);border:1px solid var(--rule);padding:18px 18px 16px;flex:1;transition:.3s}
+.map a:hover .card{border-color:var(--ink);transform:translateY(-3px)}
+.map .card b{font-family:var(--serif);font-size:19px;display:block;line-height:1.35}
+.map .card p{font-size:14.5px;color:var(--ink-2);margin-top:6px;line-height:1.55}
+.map .card .mono{display:block;margin-top:12px;color:var(--ink-2)}
+@media (max-width:900px){.map{grid-template-columns:1fr;gap:12px}.map::before{left:23px;right:auto;top:24px;bottom:24px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--red) 0 10px,transparent 10px 20px);background-size:2px 40px;animation:flowv 2.4s linear infinite}
+  @keyframes flowv{to{background-position:0 40px}}.map a{flex-direction:row;gap:14px;align-items:flex-start}.map .pin{flex:none}}
+
+.intent{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.intent a{display:block;text-decoration:none;padding:22px 24px;border-top:2px solid var(--ink);background:rgba(248,245,238,.85);transition:.3s;min-height:44px}
+.intent a:hover{background:var(--card);border-color:var(--red)}
+.intent .mono{color:var(--ink-2)}
+.intent b{font-family:var(--serif);font-size:21px;display:block;margin:6px 0 4px;line-height:1.35}
+.intent span.to{color:var(--red);font-weight:500;font-size:15px}
+@media (max-width:820px){.intent{grid-template-columns:1fr}}
+
+/* ===== METHOD ===== */
+.method-top{display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:start;margin-top:40px}
+.figcap{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--ink-2);margin-top:10px;line-height:1.5}
+.pull{font-family:var(--serif);font-size:clamp(21px,2.1vw,27px);line-height:1.5;border-left:3px solid var(--red);padding:4px 0 4px 22px;margin:30px 0}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;border-top:1px solid var(--ink);background:rgba(242,237,227,.75)}
+.s3{padding:20px 20px 6px 0}
+.s3+.s3{padding-left:20px;border-left:1px solid var(--rule)}
+.s3 .mono{color:var(--red)}
+.s3 h4{font-family:var(--serif);font-size:20px;margin:8px 0 6px}
+.s3 p{font-size:15px;color:var(--ink-2);line-height:1.6}
+.s3 p b{color:var(--ink);font-weight:600}
+@media (max-width:900px){.method-top{grid-template-columns:1fr;gap:36px}.method-top>figure{order:2}.portrait{position:relative;top:0;max-width:300px}.steps3{grid-template-columns:1fr}.s3+.s3{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+.loop{margin-top:84px;background:var(--card);border:1px solid var(--rule);padding:40px}
+.loop-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.loop-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lp{position:relative;padding:22px 20px;border:1px solid var(--rule);background:var(--paper);transition:.3s}
+.lp:hover{border-color:var(--red)}
+.lp .mono{color:var(--ink-2)}
+.lp h4{font-family:var(--serif);font-size:22px;margin:6px 0 2px}
+.lp h4 span{font-family:var(--mono);font-size:11px;color:var(--red);margin-left:6px;font-weight:500}
+.lp p{font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.lp:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--red);background:var(--card);z-index:1;line-height:1}
+@media (max-width:900px){.loop{padding:26px 20px}.loop-row{grid-template-columns:1fr 1fr}.lp:not(:last-child)::after{display:none}}
+@media (max-width:520px){.loop-row{grid-template-columns:1fr}}
+.journey{margin-top:84px;display:grid;grid-template-columns:4fr 8fr;gap:60px}
+.jl{list-style:none;border-top:1px solid var(--ink);background:rgba(242,237,227,.75)}
+.jl li{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.jl .yr{font-family:var(--mono);font-size:13px;color:var(--red);padding-top:4px}
+.jl b{font-family:var(--serif);font-size:19px;display:block;line-height:1.4}
+.jl p{font-size:15px;color:var(--ink-2);margin-top:4px;line-height:1.6}
+@media (max-width:900px){.journey{grid-template-columns:1fr;gap:16px}.jl li{grid-template-columns:92px 1fr;gap:12px}}
+
+
+/* method v4: shifts, decision chain, credentials */
+.shifts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.sh{background:var(--card);border:1px solid var(--rule);padding:20px 18px;display:flex;flex-direction:column;gap:10px}
+.sh .fr{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-family:var(--serif)}
+.sh s{color:var(--ink-2);font-size:15px;text-decoration-color:var(--red)}
+.sh .fr span{color:var(--red)}
+.sh b{font-size:20px;line-height:1.3;width:100%}
+.sh p{font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.sh .hr{margin-top:auto;font-size:13.5px;border-top:1px solid var(--rule);padding-top:10px;color:var(--ink)}
+.dec{margin-top:84px;background:var(--ink);color:var(--on-night);padding:40px}
+.dec .kicker{color:var(--red-on-dark)}
+.dec h3{font-size:clamp(22px,2.4vw,30px);margin:12px 0 26px;max-width:28ch}
+.dec h3 em{color:var(--red-on-dark)}
+.chain{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:c}
+.chain li{position:relative;border:1px solid #3a362d;padding:18px 16px;background:#1e1c17}
+.chain li:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:var(--red-on-dark);background:var(--ink);z-index:1;line-height:1}
+.chain .mono{color:var(--on-night-mute);font-size:11.5px}
+.chain b{font-family:var(--serif);font-size:20px;display:block;margin:6px 0 4px}
+.chain p{font-size:14.5px;color:#d3ccbd;line-height:1.55}
+.chain li.hu{border-color:var(--red-on-dark)}
+.chain li.out{background:var(--red);border-color:var(--red)}
+.chain li.out .mono,.chain li.out p{color:#fff}
+.split3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;border-top:1px solid #3a362d;padding-top:18px}
+.split3 .mono{color:var(--red-on-dark)}
+.split3 p{font-size:15px;color:#d3ccbd;margin-top:4px}
+.cred{list-style:none;border-top:1px solid var(--ink);margin-top:8px;background:rgba(242,237,227,.75)}
+.cred li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.cred .mono{color:var(--red)}
+.cred b{font-family:var(--serif);font-size:19px;display:block;margin:4px 0 2px}
+.cred p{font-size:15px;color:var(--ink-2);line-height:1.6}
+[data-tone=night] .jl{background:rgba(30,28,23,.85);border-top-color:var(--on-night-mute)}
+[data-tone=night] .jl li{border-color:var(--night-rule)}
+[data-tone=night] .jl .yr{color:var(--red-on-dark)}
+[data-tone=night] .jl p{color:#d3ccbd}
+@media (max-width:900px){.shifts{grid-template-columns:1fr 1fr}.chain{grid-template-columns:1fr 1fr}.chain li:not(:last-child)::after{display:none}.dec{padding:28px 22px}.split3{grid-template-columns:1fr}}
+@media (max-width:560px){.shifts,.chain{grid-template-columns:1fr}}
+
+/* ===== ROLE MAP (night) ===== */
+.rm-ctl{display:flex;flex-direction:column;gap:12px;margin:34px 0 18px}
+.pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.pick>.mono{color:var(--on-night-mute);min-width:9.5em}
+.pks{display:flex;flex-wrap:wrap;gap:6px}
+.pk{min-height:44px;padding:8px 14px;border:1px solid var(--night-rule);border-radius:2px;font-size:14.5px;color:#d3ccbd;background:rgba(20,19,15,.6);transition:.2s}
+.pk:hover{border-color:var(--on-night-mute);color:var(--on-night)}
+.pk[aria-pressed=true]{background:var(--on-night);color:var(--ink);border-color:var(--on-night)}
+.pk.now[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.rm{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.rm-plot{border:1px solid var(--night-rule);background:rgba(20,19,15,.78);padding:12px 12px 14px}
+.rm-plot svg{width:100%;height:auto;display:block;overflow:visible}
+.rm-plot .ax{stroke:var(--night-rule);stroke-width:1.5}
+.rm-plot .axl{fill:var(--on-night-mute);font:500 19px var(--mono);letter-spacing:.04em}
+.rm-plot .ql{fill:#7d776b;font:600 23px var(--serif);font-style:italic}
+.rm-plot .qn{fill:#6f6a5f;font:500 15px var(--mono)}
+.rdot{cursor:pointer;outline:none}
+.rdot .rhit{fill:transparent}
+.rdot .dt{fill:var(--on-night);transition:r .25s,fill .25s}
+.rdot .rg{fill:none;stroke:var(--red-on-dark);stroke-width:3;opacity:0;transition:opacity .25s}
+.rdot text{fill:#d3ccbd;font:500 22px var(--sans);pointer-events:none;transition:fill .25s,opacity .25s}
+.rdot:hover .dt,.rdot:focus-visible .dt{fill:var(--red-on-dark)}
+.rdot:focus-visible .rg{opacity:.6}
+.rdot.sel .dt{fill:var(--red);r:13}
+.rdot.sel .rg{opacity:1}
+.rdot.sel text{fill:var(--on-night);font-weight:600}
+.rdot.reach .dt{fill:var(--red-on-dark)}
+.rdot.dim{opacity:.22}
+.rm-plot .path{fill:none;stroke:var(--red-on-dark);stroke-width:2;stroke-dasharray:6 7;opacity:.8;animation:march 1.4s linear infinite}
+@keyframes march{to{stroke-dashoffset:-26}}
+.rm-plot .you circle{fill:var(--red)}
+.rm-plot .you text{fill:#fff;font:600 15px var(--sans)}
+.rm-sel{display:none;margin-top:12px;gap:6px;flex-direction:column}
+.rm-sel select{min-height:44px;font:inherit;font-size:15px;background:var(--night);color:var(--on-night);border:1px solid var(--night-rule);padding:8px 10px;border-radius:2px}
+.rm-side{border:1px solid var(--night-rule);background:rgba(30,28,23,.92);padding:22px 24px 24px;min-height:100%}
+.rm-side .mono{color:var(--on-night-mute)}
+.rm-side h3{font-size:clamp(22px,2.2vw,28px);margin:6px 0 2px;line-height:1.3}
+.rm-side .thn{font-family:var(--serif);font-size:17px;color:var(--red-on-dark)}
+.rm-side .sum{font-size:15.5px;color:#ddd6c7;margin:12px 0 4px}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tg{font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;border:1px solid var(--night-rule);padding:3px 8px;color:#d3ccbd}
+.rm-side h4{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--on-night-mute);margin:20px 0 8px;display:flex;justify-content:space-between;gap:10px}
+.mix{display:flex;height:8px;background:#2a2721;margin-bottom:10px}
+.mix i{display:block;height:100%}
+.tl{list-style:none;display:flex;flex-direction:column;gap:4px}
+.tl li{display:grid;grid-template-columns:22px 1fr;gap:6px;font-size:14.5px;line-height:1.5;color:#e6dfd0;padding:5px 0;border-bottom:1px solid #2a2721}
+.tl li span{color:var(--red-on-dark);text-align:center}
+.tl li[data-m=Augment] span{color:var(--on-night-mute)}
+.tl li[data-m=Human-keep] span{color:var(--on-night)}
+.tl li small{display:block;font-family:var(--mono);font-size:11px;color:var(--on-night-mute)}
+.cps{display:flex;flex-wrap:wrap;gap:6px}
+.rc{font-size:13.5px;padding:4px 10px;border:1px solid var(--night-rule);border-radius:2px;color:#e6dfd0;background:var(--night)}
+.rc.out{border-style:dashed}
+.reachb{border-left:3px solid var(--red);padding:10px 14px;background:#2a1712;margin-bottom:16px;font-size:14.5px;color:#eadfd2}
+.reachb b{font-family:var(--serif);font-size:17px;color:var(--on-night)}
+.reachb .cps{margin-top:8px}
+.reachb button.rc{min-height:36px;cursor:pointer}
+.reachb button.rc:hover{border-color:var(--red-on-dark)}
+.rm-foot{display:grid;grid-template-columns:240px 1fr;gap:28px;margin-top:28px;align-items:start}
+.rm-src button{display:block;border:1px solid var(--night-rule);padding:6px;background:var(--night-2);cursor:zoom-in;width:100%}
+.rm-src button:hover{border-color:var(--on-night-mute)}
+.read3.r2{margin-top:0}
+@media (max-width:980px){.rm{grid-template-columns:1fr}.rm-foot{grid-template-columns:1fr}.rm-src{max-width:220px}}
+@media (max-width:640px){.rdot text{opacity:0}.rdot.sel text{opacity:1}.rm-sel{display:flex}.pick>.mono{min-width:0;width:100%}}
+
+.read3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.read3 div{border-top:1px solid var(--on-night-mute);padding-top:14px}
+.read3 b{font-family:var(--serif);font-size:18px;display:block;margin-bottom:4px}
+.read3 p{font-size:14.5px;color:#d3ccbd;line-height:1.6}
+.src{font-size:13.5px;color:var(--on-night-mute);margin-top:22px;max-width:80ch;line-height:1.6}
+.rm-side .src{margin-top:8px;font-size:12.5px}
+.strip.rm-src{display:block}
+.strip.rm-src button{aspect-ratio:auto;padding:6px;background:var(--night-2);border-color:var(--night-rule);cursor:zoom-in}
+.strip.rm-src img{height:auto;object-fit:contain}
+.strip.rm-src button:hover img{transform:none}
+[data-pdf][hidden]{display:none!important}
+@media (max-width:900px){.read3{grid-template-columns:1fr}}
+/* ===== FILM COLUMN (method page) ===== */
+.method-top>.film{align-self:stretch}
+.film{display:flex;flex-direction:column;gap:10px;margin:0}
+.film .fr{position:relative;flex:1 1 0;min-height:190px;margin:0;overflow:hidden;border:1px solid var(--rule);background:var(--paper-2)}
+.film .fr.tall{flex-grow:1.5}
+.film .fr button{display:block;width:100%;height:100%;cursor:zoom-in;position:absolute;inset:0}
+.film .fr img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 40%);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.film .fr button:hover img,.film .fr button:focus-visible img{transform:scale(1.04)}
+.film figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;color:#f4efe4;background:linear-gradient(0deg,rgba(20,19,15,.8),transparent);pointer-events:none}
+@media (max-width:900px){.film .fr,.film .fr.tall{flex:none;min-height:0;aspect-ratio:4/3}}
+/* ===== HERO PORTRAIT ===== */
+.hero-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:64px;align-items:center}
+.face{margin:0}
+.face img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%;border:1px solid var(--rule);box-shadow:14px 14px 0 var(--red-soft);background:var(--card)}
+.face figcaption{margin-top:16px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+@media (max-width:900px){.hero-g{grid-template-columns:1fr;gap:28px}.face{max-width:210px}}
+.portrait-img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border:1px solid var(--rule);position:sticky;top:100px}
+@media (max-width:900px){.portrait-img{position:relative;top:0;max-width:300px}}
+
+/* ===== FOOTER · EDIT · PDF ===== */
+.sitefoot{border-top:1px solid var(--rule);padding:22px 0 30px;font-size:14px;color:var(--ink-2)}
+[data-tone=night] .sitefoot{border-color:var(--night-rule);color:var(--on-night-mute)}
+.sitefoot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px}
+.sitefoot .acts{display:flex;flex-wrap:wrap;gap:8px}
+.fb{min-height:44px;padding:8px 16px;border:1px solid currentColor;border-radius:2px;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.fb:hover{color:var(--red)}
+[data-tone=night] .fb:hover{color:var(--red-on-dark)}
+.fb[hidden]{display:none}
+.fb svg{width:15px;height:15px}
+.ebar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:150;background:var(--ink);color:var(--paper);display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 12px 10px 18px;max-width:calc(100vw - 24px);box-shadow:0 18px 50px rgba(0,0,0,.3)}
+.ebar[hidden]{display:none}
+.ebar .st{font-size:13.5px;max-width:46ch;line-height:1.45}
+.ebar button{min-height:40px;padding:6px 12px;border:1px solid #57524a;font-size:13.5px;color:var(--paper);border-radius:2px}
+.ebar button:hover{border-color:var(--paper)}
+.ebar button.pri{background:var(--red);border-color:var(--red);color:#fff}
+body.editing [data-e]{outline:1px dashed rgba(196,54,28,.45);outline-offset:3px;cursor:text}
+body.editing [data-e]:hover{outline-color:var(--red)}
+body.editing [data-e]:focus{outline:2px solid var(--red);background:rgba(243,219,209,.35)}
+body.editing[data-tone=night] [data-e]:focus{background:rgba(242,164,140,.12)}
+body.editing [data-e].chg{outline-style:solid;outline-color:rgba(196,54,28,.7)}
+body.editing{padding-bottom:110px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:160;background:var(--ink);color:var(--paper);padding:12px 18px;font-size:14px;max-width:calc(100vw - 24px)}
+.toast[hidden]{display:none}
+#pdfStage{position:absolute;left:-30000px;top:0;pointer-events:none}
+#pdfStage .page{display:block!important}
+#pdfStage .rv{opacity:1!important;transform:none!important}
+#pdfStage .page[data-tone=night]{background:var(--night);color:var(--on-night)}
+#pdfStage .page[data-tone=paper]{background:var(--paper);color:var(--ink)}
+#pdfStage .rm-sel{display:none!important}
+#pdfStage .rm-plot .path{animation:none}
+
+/* ===== CHECKUP ===== */
+.rd{display:grid;grid-template-columns:5fr 7fr;gap:52px;align-items:start;margin-top:36px}
+.form{background:var(--card);border:1px solid var(--rule);box-shadow:0 30px 60px -40px rgba(23,21,15,.45)}
+.form-h{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:2px solid var(--ink)}
+.form-h b{font-family:var(--serif);font-size:18px}
+.form-h .mono{color:var(--ink-2)}
+.form-b{padding:28px 24px 24px;min-height:420px}
+.dots{display:flex;gap:6px;margin-bottom:22px}
+.dots i{flex:1;height:4px;background:var(--rule);transition:.3s}
+.dots i.on{background:var(--red)}
+.q .mono{color:var(--red)}
+.q h3{font-size:23px;line-height:1.45;margin:8px 0 20px;outline:none}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{text-align:left;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;min-height:52px;padding:14px 16px;border:1px solid var(--rule);background:var(--paper);font-size:15.5px;line-height:1.5;transition:.2s;border-radius:2px}
+.opt:hover{border-color:var(--ink)}
+.opt[aria-pressed=true]{border-color:var(--red);background:var(--red-soft)}
+.opt span{font-family:var(--mono);font-size:12px;width:26px;height:26px;border:1px solid currentColor;display:grid;place-items:center;border-radius:50%}
+.form-f{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.back{min-height:44px;padding:10px 0;font-size:14.5px;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+.back:disabled{opacity:.35;cursor:default}
+.rx{animation:pin .5s ease}
+.stamp{display:inline-block;font-family:var(--mono);font-size:12px;color:var(--red);border:2px solid var(--red);padding:5px 10px;transform:rotate(-2deg);margin-bottom:14px}
+.rx h3{font-size:28px;margin-bottom:6px;line-height:1.3;outline:none}
+.rx .score{font-family:var(--mono);font-size:12px;color:var(--ink-2);margin-bottom:18px}
+.rx dl{display:grid;grid-template-columns:110px 1fr;gap:14px 16px;border-top:1px solid var(--rule);padding-top:18px}
+.rx dt{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:3px}
+.rx dd{font-size:15.5px;line-height:1.6}
+.rx .btns{margin-top:24px}
+.note{font-size:13.5px;color:var(--ink-2);margin-top:16px}
+.stages{list-style:none;border-top:1px solid var(--ink);background:rgba(242,237,227,.75)}
+.stages li{padding:18px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:58px 1fr;gap:12px;transition:.3s}
+.stages li .mono{color:var(--ink-2);padding-top:4px}
+.stages li b{font-family:var(--serif);font-size:19px;display:block}
+.stages li p{font-size:14.5px;color:var(--ink-2)}
+.stages li.hit{background:var(--red-soft);padding-left:12px;padding-right:12px;margin:0 -12px}
+.stages li.hit .mono{color:var(--red)}
+@media (max-width:900px){.rd{grid-template-columns:1fr}.rx dl{grid-template-columns:1fr;gap:4px}.rx dd{margin-bottom:10px}}
+
+/* ===== PROOF ===== */
+.sub-h{margin-top:90px}
+.mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:36px}
+.mosaic .ph{overflow:hidden;background:#cfc6b4}
+.mosaic img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) sepia(.06);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mosaic figure:hover img{transform:scale(1.04)}
+.m1{grid-column:1/8;grid-row:span 2;display:flex;flex-direction:column}.m1 .ph{flex:1;min-height:380px}
+.m2{grid-column:8/13}.m2 .ph{aspect-ratio:16/10}
+.m3{grid-column:8/13}.m3 .ph{aspect-ratio:4/3}
+.m4{grid-column:1/5}.m4 .ph{aspect-ratio:4/3}
+.m5{grid-column:5/9}.m5 .ph{aspect-ratio:4/3}
+.m6{grid-column:9/13;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;background:var(--ink);color:var(--on-night)}
+.m6 q{font-family:var(--serif);font-size:22px;line-height:1.5;quotes:none}
+.m6 .mono{color:var(--red-on-dark);margin-top:16px}
+.mosaic figcaption{background:rgba(242,237,227,.8)}
+@media (max-width:900px){.mosaic{grid-template-columns:1fr 1fr}.mosaic figure{grid-column:auto!important;grid-row:auto!important}.m1 .ph{aspect-ratio:4/3;min-height:0}.m1,.m6{grid-column:1/3!important}}
+@media (max-width:560px){.mosaic{grid-template-columns:1fr}.m1,.m6{grid-column:auto!important}}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.book{background:var(--card);border:1px solid var(--rule);display:flex;flex-direction:column;transition:.35s}
+.book:hover{transform:translateY(-5px);box-shadow:0 22px 40px -24px rgba(23,21,15,.35)}
+.book .cv{aspect-ratio:1/1;overflow:hidden;background:var(--paper-2);border-bottom:1px solid var(--rule)}
+.book .cv img{width:100%;height:100%;object-fit:cover}
+.book .bd{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.book .yr{display:flex;justify-content:space-between;color:var(--ink-2)}
+.book .yr b{color:var(--red);font-weight:500}
+.book h3{font-size:22px;line-height:1.35}
+.book .sub{font-size:15px;color:var(--ink-2);margin-top:-4px}
+.book .hr{font-size:14.5px;background:var(--red-soft);padding:12px 14px;line-height:1.55}
+.book .hr b{font-family:var(--mono);font-size:11.5px;display:block;color:var(--red-deep);font-weight:500;margin-bottom:2px}
+.book dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:13.5px;color:var(--ink-2);margin-top:auto;padding-top:10px;border-top:1px solid var(--rule)}
+.book dt{font-family:var(--mono);font-size:11.5px;padding-top:2px}
+.book a.more{font-size:14.5px;color:var(--red);font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:900px){.shelf{grid-template-columns:1fr;max-width:520px}}
+.kn{list-style:none;margin-top:36px;border-top:1px solid var(--ink)}
+.kn>li{display:grid;grid-template-columns:64px 5fr 7fr;gap:26px;padding:32px 0;border-bottom:1px solid var(--rule);background:rgba(242,237,227,.6)}
+.kn .no{font-family:var(--serif);font-size:40px;color:var(--red);line-height:1}
+.kn h3{font-size:25px;line-height:1.3}
+.kn .meta{margin:8px 0 12px;color:var(--ink-2);display:block}
+.kn p{font-size:15.5px;color:var(--ink-2)}
+.kn .for{font-size:14px;margin-top:12px}
+.kn .for b{font-family:var(--mono);font-size:12px;color:var(--red);font-weight:500;margin-right:8px}
+.chap{margin-top:10px;display:inline-block;font-size:13.5px;background:var(--ink);color:var(--on-night);padding:4px 10px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-content:start}
+.strip button{aspect-ratio:16/9;overflow:hidden;border:1px solid var(--rule);background:var(--paper-2);position:relative}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.strip button:hover img{transform:scale(1.06)}
+.soon{border:1.5px dashed var(--mute);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:26px;text-align:center;color:var(--ink-2);min-height:150px;background:var(--card)}
+.soon b{font-family:var(--serif);color:var(--ink);font-size:18px}
+@media (max-width:900px){.kn>li{grid-template-columns:1fr;gap:12px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== WORK (night) ===== */
+.fm{margin-top:36px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.f{padding:24px 22px 26px;border:1px solid var(--night-rule);background:rgba(30,28,23,.88);position:relative;transition:.3s}
+.f .mono{color:var(--red-on-dark)}
+.f h3{font-size:22px;margin:8px 0 2px}
+.f .t{font-family:var(--mono);font-size:12px;color:var(--on-night-mute);margin-bottom:12px}
+.f p{font-size:15px;color:#d3ccbd}
+.f ul{list-style:none;margin-top:12px;font-size:14.5px;color:#d3ccbd}
+.f li{padding:6px 0 6px 18px;position:relative;border-top:1px dotted var(--night-rule)}
+.f li::before{content:"–";position:absolute;left:0;color:var(--red-on-dark)}
+.f.rec{border-color:var(--red-on-dark);box-shadow:0 0 0 1px var(--red-on-dark)}
+.f .tag{display:none;position:absolute;top:-12px;left:18px;background:var(--red-on-dark);color:var(--night);font-size:12.5px;font-weight:600;padding:3px 10px}
+.f.rec .tag{display:block}
+@media (max-width:900px){.fm{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.fm{grid-template-columns:1fr}}
+.recline{margin-top:18px;font-size:15px;color:#d3ccbd;min-height:24px}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-top:1px solid var(--night-rule)}
+.cgrid>div{padding:24px 22px 26px 0}
+.cgrid>div+div{padding-left:22px;border-left:1px solid var(--night-rule)}
+.cgrid .mono{color:var(--on-night-mute)}
+.cgrid b{font-family:var(--serif);font-size:clamp(19px,2vw,25px);display:block;margin:8px 0 12px;word-break:break-word}
+.cgrid a{text-decoration:none}
+.cgrid a:hover{color:var(--red-on-dark)}
+.cp{min-height:44px;padding:8px 14px;border:1px solid var(--night-rule);font-size:14px;border-radius:2px;color:#d3ccbd}
+.cp:hover{border-color:var(--on-night-mute);color:var(--on-night)}
+@media (max-width:820px){.cgrid{grid-template-columns:1fr}.cgrid>div+div{padding-left:0;border-left:0;border-top:1px solid var(--night-rule)}}
+.foot{margin-top:70px;padding:24px 0 40px;border-top:1px solid var(--night-rule);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--on-night-mute)}
+
+/* ===== lightbox ===== */
+.lb{position:fixed;inset:0;background:rgba(14,13,10,.95);z-index:120;display:none;align-items:center;justify-content:center;padding:60px 76px}
+.lb.open{display:flex}
+.lb img{max-height:78vh;max-width:100%;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lb .lc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--on-night-mute)}
+.lb button{color:var(--on-night);min-width:48px;min-height:48px;font-size:28px}
+.lb .x{position:absolute;top:14px;right:16px}
+.lb .nv{position:absolute;top:50%;transform:translateY(-50%)}
+.lb .pv{left:12px}.lb .nx{right:12px}
+@media (max-width:600px){.lb{padding:60px 12px}.lb .nv{top:auto;bottom:56px;transform:none}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body data-tone="paper">
+<a class="skip" href="#content">ข้ามไปที่เนื้อหา</a>
+<canvas id="fluid" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home"><b>นสพ. กฤดากร คเชนทร์ชัย</b><span>Work &amp; Capability Architect</span></a>
+    <nav aria-label="เส้นทางของเว็บไซต์" style="flex:1;display:flex">
+      <ol class="rail" id="rail"><i class="fill" id="fill" aria-hidden="true"></i></ol>
+    </nav>
+    <div class="tools">
+      <button class="ib" id="motionB" aria-pressed="false" title="หยุดหรือเล่นพื้นหลังเคลื่อนไหว">
+        <svg id="motionI" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
+        <span class="sr" id="motionT" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">หยุดพื้นหลังเคลื่อนไหว</span>
+      </button>
+      <button class="ib" type="button" data-pdf hidden title="ดาวน์โหลดโปรไฟล์ PDF" aria-label="ดาวน์โหลดโปรไฟล์ PDF"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13h10"/></svg></button>
+      <button class="ib menu-b" id="menuB" aria-expanded="false" aria-controls="sheet"><span id="menuT">เส้นทาง</span></button>
+    </div>
+  </div>
+</header>
+<div class="sheet" id="sheet"><ol id="sheetL"></ol></div>
+
+<main id="content" tabindex="-1">
+
+<!-- ================= HOME ================= -->
+<section class="page" data-route="home" data-tone="paper" data-title="Kridhakorn Kachenchai — Work & Capability Architect">
+  <div class="hero">
+    <div class="photo"><img src="assets/hero-room.jpg" alt="" width="2000" height="1287" fetchpriority="high"></div>
+    <div class="wrap hero-g">
+      <div>
+      <div class="kicker rv">สำหรับผู้นำ HR ที่กำลังเตรียมองค์กรสู่ปี 2027</div>
+      <h1 class="rv d1">ออกแบบงาน บทบาท และทักษะใหม่ <em>ก่อนที่ AI จะออกแบบแทนเรา</em></h1>
+      <p class="en rv d2">I help HR teams redesign work, roles and skills for the AI era — decoding how work is changing, then designing how people and AI decide together.</p>
+      <div class="who rv d2"><b>นสพ. กฤดากร คเชนทร์ชัย (โอม)</b><span>Work &amp; Capability Architect · AI Era</span></div>
+      <div class="btns rv d3">
+        <a class="btn solid" href="#method">เริ่มเส้นทาง · ป้ายที่ 1 →</a>
+        <a class="btn line" href="#roles">ข้ามไปดูแผนที่บทบาท</a>
+      </div>
+      <p class="hcap mono rv">ภาพเบื้องหลัง: ห้องเวิร์กช็อปที่ผมบรรยาย</p>
+      </div>
+      <figure class="face rv d2"><img src="assets/portrait-2.jpg" alt="นสพ. กฤดากร คเชนทร์ชัย (โอม)" width="900" height="1125" fetchpriority="high"><figcaption>นสพ. กฤดากร คเชนทร์ชัย · กรุงเทพฯ</figcaption></figure>
+    </div>
+  </div>
+  <div class="proof">
+    <div class="wrap">
+      <div class="pf rv"><div class="n">15<small>+</small></div><p>ปี ทำงานตรงจุดตัดของคน เทคโนโลยี และองค์กร</p></div>
+      <div class="pf rv d1"><div class="n">3</div><p>หนังสือที่ร่วมเขียน กับสำนักพิมพ์บ้านพระอาทิตย์</p></div>
+      <div class="pf rv d2"><div class="n">1,104</div><p>หน้า เรื่อง AI, Smart City และ Startup รวมสามเล่ม</p></div>
+      <div class="pf rv d3"><div class="n">4</div><p>ชุด keynote เรื่องงาน คน และทักษะในยุค AI</p></div>
+    </div>
+  </div>
+  <div class="wrap sec">
+    <div class="map-h">
+      <div>
+        <div class="kicker rv">เส้นทางในเว็บนี้</div>
+        <h2 class="rv d1">5 ป้าย จากรู้จักกัน<br><em>จนถึงเริ่มงานด้วยกัน</em></h2>
+      </div>
+      <p class="mono rv" style="color:var(--ink-2)">ใช้เวลารวมประมาณ 8 นาที · กดป้ายไหนก่อนก็ได้</p>
+    </div>
+    <ol class="map" id="map" data-noedit></ol>
+    <div style="margin-top:70px">
+      <div class="kicker rv">หรือเลือกทางลัดตามสิ่งที่คุณมองหา</div>
+      <div class="intent">
+        <a class="rv" href="#method"><span class="mono">อยากรู้จักก่อน</span><b>คนนี้คือใคร และคิดแบบไหน</b><span class="to">ไปป้ายที่ 1 →</span></a>
+        <a class="rv d1" href="#roles"><span class="mono">อยากลองกับงานตัวเอง</span><b>บทบาท HR ใหม่ 19 แบบ คุณจะไปทางไหน</b><span class="to">ไปป้ายที่ 2 →</span></a>
+        <a class="rv d2" href="#proof"><span class="mono">กำลังหาวิทยากร</span><b>ดูเวที หนังสือ และ keynote</b><span class="to">ไปป้ายที่ 4 →</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1 METHOD ================= -->
+<section class="page" data-route="method" data-tone="paper" data-title="1 · วิธีคิด — Kridhakorn Kachenchai">
+  <div class="wrap">
+    <div class="phead">
+      <span class="stop">ป้าย <b>1</b> จาก 5 · วิธีคิด</span>
+      <h1 tabindex="-1">ถอดรหัสการเปลี่ยนแปลง <em>ให้คนกับ AI ตัดสินใจได้ดีขึ้น</em></h1>
+      <p class="lede">AI ไม่ได้ทำให้องค์กรเก่งขึ้นเอง องค์กรเก่งขึ้นเมื่อรู้ว่ากติกาของงานกำลังเปลี่ยนไปทางไหน และออกแบบให้คนกับ AI ต่างทำส่วนที่ตัวเองทำได้ดีที่สุด</p>
+      <div class="get"><span>4 paradigm ที่กำลังเปลี่ยน</span><span>คน × AI ในการตัดสินใจ</span><span>ประสบการณ์ด้านเทคโนโลยี</span><span>วิธีนำ AI เข้าองค์กร</span></div>
+    </div>
+
+    <div class="sub-h" style="margin-top:56px">
+      <div class="kicker rv">Paradigm ที่ผมถอดรหัส</div>
+      <h2 class="rv d1">กติกาเดิมของงาน <em>กำลังถูกเขียนใหม่</em></h2>
+    </div>
+    <div class="shifts">
+      <article class="sh rv"><div class="fr"><s>ตำแหน่งงาน</s><span aria-hidden="true">→</span><b>ทักษะ</b></div><p>คนถูกมองผ่านสิ่งที่ทำได้จริง ไม่ใช่ชื่อตำแหน่งหรือจำนวนปี</p><span class="hr">HR ต้องมีข้อมูลทักษะที่เชื่อถือได้</span></article>
+      <article class="sh rv d1"><div class="fr"><s>AI เป็นเครื่องมือ</s><span aria-hidden="true">→</span><b>AI เป็นเพื่อนร่วมงาน</b></div><p>AI agent รับงานต่อกันเป็นขั้นตอน ไม่ได้แค่ตอบคำถาม</p><span class="hr">HR ต้องออกแบบงานที่คนกับ AI ส่งต่อกัน</span></article>
+      <article class="sh rv d2"><div class="fr"><s>รายงานย้อนหลัง</s><span aria-hidden="true">→</span><b>ข้อมูลช่วยตัดสินใจ</b></div><p>ข้อมูลถูกใช้ก่อนตัดสินใจ ไม่ใช่สรุปหลังเรื่องเกิดไปแล้ว</p><span class="hr">HR ต้องอ่านข้อมูลและตั้งคำถามเป็น</span></article>
+      <article class="sh rv d3"><div class="fr"><s>โครงสร้างตายตัว</s><span aria-hidden="true">→</span><b>ทีมตามโจทย์</b></div><p>งานจัดเป็นโปรเจกต์และทีมข้ามสายงานมากขึ้น</p><span class="hr">HR ต้องย้ายคนตามทักษะได้คล่อง</span></article>
+    </div>
+
+    <div class="dec rv">
+      <div class="kicker">คน × AI ในการตัดสินใจ</div>
+      <h3>AI ทำให้เร็วและเห็นกว้าง <em>คนทำให้ถูกบริบทและรับผิดชอบได้</em></h3>
+      <ol class="chain">
+        <li><span class="mono">ขั้น 1 · Raw Data</span><b>ข้อมูลดิบ</b><p>ข้อมูลงาน คน และผลลัพธ์ ที่ตรวจที่มาและล็อกไว้ก่อนใช้</p></li>
+        <li><span class="mono">ขั้น 2 · AI &amp; Analytics</span><b>AI วิเคราะห์</b><p>คัดกรอง หาแพทเทิร์น และร่างทางเลือกได้เร็วและครอบคลุม</p></li>
+        <li class="hu"><span class="mono">ขั้น 3 · Human Interpretation</span><b>คนตีความ</b><p>เทียบกับบริบทจริง และหาสิ่งที่ AI มองไม่เห็น</p></li>
+        <li class="out"><span class="mono">ขั้น 4 · Better Decisions</span><b>ตัดสินใจได้ดีขึ้น</b><p>เร็วขึ้น พลาดน้อยลง และอธิบายเหตุผลได้</p></li>
+      </ol>
+      <div class="split3">
+        <div><span class="mono">AI ทำ</span><p>รวบรวม คัดกรอง หาแพทเทิร์น ร่างทางเลือก</p></div>
+        <div><span class="mono">คนตรวจ</span><p>ตัวเลขถูกไหม เข้ากับบริบทไหม ข้อมูลใครต้องปกป้อง</p></div>
+        <div><span class="mono">คนตัดสิน</span><p>เลือก ลงชื่อ และรับผิดชอบผลที่เกิดกับคน</p></div>
+      </div>
+    </div>
+
+    <div class="method-top" style="margin-top:96px">
+      <div class="film rv" role="group" aria-label="ภาพจากงานที่ไปพบปะคนในวงการ">
+        <figure class="fr" style="--op:50% 38%"><button type="button"><img src="assets/film/f1.jpg" alt="พบปะเพื่อนร่วมวงการที่งาน Sustrends" width="900" height="675" loading="lazy"></button><figcaption>งาน Sustrends</figcaption></figure>
+        <figure class="fr tall" style="--op:50% 28%"><button type="button"><img src="assets/film/f2.jpg" alt="พบปะเพื่อนร่วมวงการที่งาน Techsauce Global Summit" width="900" height="1170" loading="lazy"></button><figcaption>Techsauce Global Summit</figcaption></figure>
+        <figure class="fr" style="--op:50% 42%"><button type="button"><img src="assets/film/f3.jpg" alt="พบปะเพื่อนร่วมวงการที่งานสถาปนิก'69" width="900" height="675" loading="lazy"></button><figcaption>งาน สถาปนิก'69</figcaption></figure>
+        <figure class="fr" style="--op:50% 38%"><button type="button"><img src="assets/film/f4.jpg" alt="ก่อนเริ่มงานสัมมนา พบปะเพื่อนร่วมวงการ" width="900" height="675" loading="lazy"></button><figcaption>ก่อนเริ่มงาน · พบปะคนในวงการ</figcaption></figure>
+        <figure class="fr" style="--op:50% 62%"><button type="button"><img src="assets/film/f5.jpg" alt="ทีม Craftify Sport ที่งาน Ari Youth Cup 2026" width="900" height="675" loading="lazy"></button><figcaption>Ari Youth Cup 2026 · Craftify Sport</figcaption></figure>
+      </div>
+      <div>
+        <div class="kicker rv">ประสบการณ์ด้านเทคโนโลยี</div>
+        <h2 class="rv d1">ทำงานกับ AI จริง <em>ทั้งวิจัย สร้าง และสอน</em></h2>
+        <p class="lede rv">กว่า 15 ปีที่ทำงานตรงจุดตัดของเทคโนโลยี ธุรกิจ และคน ตั้งแต่วิจัยเทคโนโลยีใหม่ในองค์กรขนาดใหญ่ ไปจนถึงสร้างระบบวิเคราะห์ข้อมูลด้วย AI ที่ใช้งานจริง</p>
+        <ul class="cred rv">
+          <li><span class="mono">2022–2025 · MQDC (Idyllias)</span><b>AVP · Research Lead, Metaverse &amp; AI</b><p>นำทีม R&amp;D ด้าน AI และเทคโนโลยีเสมือนจริง ร่วมงานกับพันธมิตรวิจัยรวมถึง MIT Media Lab สร้างต้นแบบผลิตภัณฑ์ที่ใช้ AI และออกแบบโปรแกรม digital upskilling</p></li>
+          <li><span class="mono">2025– · Craftify Thailand</span><b>ผู้ก่อตั้ง · AI วิเคราะห์ข้อมูลกีฬา</b><p>ให้ AI วิเคราะห์ข้อมูลเกม แล้วให้คนแปลผลเป็นแผนพัฒนารายบุคคล (IDP) สำหรับโค้ชและนักกีฬา เป็นตัวอย่างจริงของคน × AI ในการตัดสินใจ</p></li>
+          <li><span class="mono">2018– · DinoTech 5.0</span><b>ผู้ร่วมก่อตั้ง · วิจัยเทรนด์เทคโนโลยี</b><p>ติดตาม AI, semiconductor และ smart city จนเป็นหนังสือ 3 เล่มกับสำนักพิมพ์บ้านพระอาทิตย์</p></li>
+          <li><span class="mono">หลักสูตร · AI for Work</span><b>สอนใช้ AI ในงานจริง</b><p>เลือกโมเดลให้ตรงงาน กรอบการเขียน prompt, AI agent และการใช้ AI บนเครื่องตัวเองเพื่อไม่ส่งข้อมูลสำคัญออกนอกองค์กร</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-h" style="margin-top:96px">
+      <div class="kicker rv">การนำ AI เข้าองค์กร</div>
+      <h2 class="rv d1">ใส่ AI เข้าไป <em>โดยระบบคนไม่ปฏิเสธ</em></h2>
+    </div>
+    <p class="pull rv">การนำ AI เข้าองค์กรเหมือนการปลูกถ่ายอวัยวะ อวัยวะดีแค่ไหนก็ไม่รอด ถ้าร่างกายปฏิเสธ</p>
+    <div class="steps3 rv">
+      <div class="s3"><span class="mono">ขั้นที่ 1</span><h4>ตรวจความเข้ากันได้</h4><p>งานแบบไหนในทีม HR ที่เหมาะให้ AI ทำ <b>และงานไหนที่ไม่ควรแตะ</b></p></div>
+      <div class="s3"><span class="mono">ขั้นที่ 2</span><h4>เตรียมระบบภูมิคุ้มกัน</h4><p>ปรับบทบาท ทักษะ และวัฒนธรรม <b>ก่อน</b>เครื่องมือจะมาถึงมือพนักงาน</p></div>
+      <div class="s3"><span class="mono">ขั้นที่ 3</span><h4>เฝ้าระวังการปฏิเสธ</h4><p>ติดตามแรงต้าน ความล้า และคนเก่งที่เริ่มเงียบ <b>แล้วปรับแผนตามจริง</b></p></div>
+    </div>
+    <div class="loop rv">
+      <div class="loop-h"><h3>วิธีทำงาน 4 ขั้น</h3><span class="mono" style="color:var(--ink-2)">Observe → Diagnose → Prescribe → Monitor</span></div>
+      <div class="loop-row">
+        <div class="lp"><span class="mono">ขั้น 1</span><h4>สังเกต<span>OBSERVE</span></h4><p>ฟังทีม HR และผู้บริหาร เก็บข้อมูลจริงจากงานประจำวัน</p></div>
+        <div class="lp"><span class="mono">ขั้น 2</span><h4>วินิจฉัย<span>DIAGNOSE</span></h4><p>แยกให้ออกว่าปัญหาอยู่ที่คน ทักษะ โครงสร้าง หรือเครื่องมือ</p></div>
+        <div class="lp"><span class="mono">ขั้น 3</span><h4>ออกแบบ<span>PRESCRIBE</span></h4><p>ออกแบบบทบาท งาน และแผนพัฒนาทักษะที่ทีมทำได้จริง</p></div>
+        <div class="lp"><span class="mono">ขั้น 4</span><h4>ติดตามผล<span>MONITOR</span></h4><p>วัดผลด้วยตัวชี้วัดที่ตกลงกันไว้ แล้วปรับเมื่อสถานการณ์เปลี่ยน</p></div>
+      </div>
+    </div>
+    <a class="next" href="#roles"><span class="n">2</span><div><span class="mono">ป้ายถัดไป · ประมาณ 3 นาที</span><b>แผนที่บทบาท HR แห่งอนาคต</b><p>19 บทบาท 97 งาน ดูว่างานไหน AI ช่วย งานไหนคนต้องทำเอง และจากสายงานของคุณไปบทบาทไหนได้</p></div><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= 2 ROLE MAP ================= -->
+<section class="page" data-route="roles" data-tone="night" data-title="2 · แผนที่บทบาท HR — Kridhakorn Kachenchai">
+  <div class="wrap">
+    <div class="phead">
+      <span class="stop">ป้าย <b>2</b> จาก 5 · แผนที่บทบาท HR</span>
+      <h1 tabindex="-1">19 บทบาท HR แห่งอนาคต <em>คุณอยู่ตรงไหน จะไปทางไหน</em></h1>
+      <p class="lede">กดจุดบนแผนที่เพื่อดูว่าแต่ละบทบาททำงานอะไร งานไหน AI ช่วย งานไหนคนต้องทำเอง และต้องใช้สมรรถนะอะไร หรือเลือกสายงานปัจจุบันของคุณ แล้วดูว่าเดินไปบทบาทไหนได้บ้าง</p>
+      <div class="get"><span>19 บทบาท · 97 งาน</span><span>37 สมรรถนะ</span><span>77 ตำแหน่งต้นทาง</span></div>
+    </div>
+
+    <div class="rm-ctl" data-noedit>
+      <div class="pick" role="group" aria-labelledby="pkNowL">
+        <span class="mono" id="pkNowL">ตอนนี้คุณทำงานสาย</span>
+        <div class="pks" id="pkNow"></div>
+      </div>
+      <div class="pick" role="group" aria-labelledby="pkFirmL">
+        <span class="mono" id="pkFirmL">แหล่งที่มา</span>
+        <div class="pks" id="pkFirm"></div>
+      </div>
+    </div>
+
+    <div class="rm" id="roleApp" data-noedit>
+      <div class="rm-plot">
+        <svg id="rmSvg" viewBox="0 0 1000 1000" role="group" aria-label="แผนที่ 19 บทบาท แกนนอน จากงานคนและความสัมพันธ์ ไปงานเทคนิคและระบบ แกนตั้ง จากงานธุรกิจ ลงไปงานภายใน HR"></svg>
+        <label class="rm-sel"><span class="mono">หรือเลือกจากรายชื่อ</span>
+          <select id="rmSel"></select></label>
+      </div>
+      <aside class="rm-side" id="rmSide" aria-live="polite"></aside>
+    </div>
+
+    <div class="rm-foot">
+      <div class="strip rm-src">
+        <button type="button"><img src="assets/future-hr-matrix.jpg" alt="ภาพต้นฉบับ Future HR Model Roles · 4 ควอแดรนต์ 19 บทบาท" width="1080" height="1316" loading="lazy"></button>
+      </div>
+      <div>
+        <div class="read3 r2">
+          <div><b>✦ งานใหม่</b><p>งานที่ยังไม่มีเจ้าของในทีม HR วันนี้ เช่น ออกแบบ agent workflow หรือคุมกติกาการใช้ข้อมูลคน</p></div>
+          <div><b>◐ AI ช่วย</b><p>งานเดิมที่ AI ร่าง วิเคราะห์ หรือเสนอทางเลือก แล้วคนตัดสินใจและรับผิดชอบ</p></div>
+          <div><b>● คนต้องทำเอง</b><p>งานที่ต้องใช้ความไว้ใจ ความยุติธรรม และการอ่านคน เช่น โค้ชผู้บริหาร ไกล่เกลี่ยข้อพิพาท</p></div>
+        </div>
+        <p class="src">แผนที่ 19 บทบาทรวบรวมจากรายงานอนาคตงาน HR ของ Wowledge, McKinsey, PwC, Deloitte และ Gartner แล้วผมแตกเป็นงาน สมรรถนะ และตำแหน่งต้นทาง ชื่อภาษาไทยและคำสรุปเป็นการเรียบเรียงของผม ส่วน Quadrant และ evidence A–C แสดงตามไฟล์ต้นทาง กดภาพซ้ายเพื่อดูแผนที่ต้นฉบับ</p>
+      </div>
+    </div>
+
+    <a class="next" href="#checkup" style="margin-top:56px"><span class="n">3</span><div><span class="mono">ป้ายถัดไป · ประมาณ 1 นาที</span><b>ประเมินความพร้อมขององค์กรคุณ</b><p>ตอบ 5 ข้อ แล้วรับผลประเมินว่าองค์กรอยู่ระยะไหน</p></div><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= 3 CHECKUP ================= -->
+<section class="page" data-route="checkup" data-tone="paper" data-title="3 · ประเมินความพร้อม — Kridhakorn Kachenchai">
+  <div class="wrap">
+    <div class="phead">
+      <span class="stop">ป้าย <b>3</b> จาก 5 · ประเมินความพร้อม</span>
+      <h1 tabindex="-1">สมมติว่าคุณคือหัวหน้า HR <em>ในปี 2027</em></h1>
+      <p class="lede">ตอบ 5 คำถามตามสภาพจริงขององค์กรคุณ แล้วรับผลประเมินว่าตอนนี้อยู่ระยะไหน พร้อมสิ่งแรกที่ควรทำใน 90 วัน</p>
+    </div>
+    <div class="rd">
+      <ol class="stages rv" id="stages">
+        <li data-s="1"><span class="mono">ระยะ 1</span><div><b>Job-centric HR</b><p>จ้างด้วยตำแหน่งและวุฒิ ข้อมูลทักษะยังไม่มี</p></div></li>
+        <li data-s="2"><span class="mono">ระยะ 2</span><div><b>Skill-aware HR</b><p>เริ่มวัดทักษะ แต่ยังทำเป็นจุด ๆ ไม่เป็นระบบ</p></div></li>
+        <li data-s="3"><span class="mono">ระยะ 3</span><div><b>Systemic HR</b><p>งาน ทักษะ และ AI ถูกออกแบบร่วมกันทั้งองค์กร</p></div></li>
+      </ol>
+      <div class="form rv d1">
+        <div class="form-h"><b>แบบประเมินความพร้อม HR · 2027</b><span class="mono" id="qn" data-noedit>1 / 5</span></div>
+        <div class="form-b" id="formB" data-noedit></div>
+      </div>
+    </div>
+    <a class="next" href="#proof" style="margin-top:70px"><span class="n">4</span><div><span class="mono">ป้ายถัดไป · ประมาณ 2 นาที</span><b>ผลงาน: เวที หนังสือ และ keynote</b><p>ดูหลักฐานจริง และเปิดดูสไลด์ที่ใช้บรรยาย</p></div><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= 4 PROOF ================= -->
+<section class="page" data-route="proof" data-tone="paper" data-title="4 · ผลงาน — Kridhakorn Kachenchai">
+  <div class="wrap">
+    <div class="phead">
+      <span class="stop">ป้าย <b>4</b> จาก 5 · ผลงาน</span>
+      <h1 tabindex="-1">พูดในห้องที่คนกำลัง <em>เปลี่ยนวิธีทำงาน</em></h1>
+      <p class="lede">ทั้งเวทีหนังสือระดับชาติ ไลฟ์คุยเรื่อง AI และเวิร์กช็อปที่ผู้เข้าร่วมได้ลองใช้เครื่องมือจริงในห้อง</p>
+      <div class="get"><span>ภาพจากเวที</span><span>หนังสือ 3 เล่ม</span><span>keynote 4 ชุด พร้อมสไลด์</span></div>
+    </div>
+    <div class="mosaic">
+      <figure class="m1 rv"><div class="ph"><img src="assets/stage-ai-for-work.jpg" alt="บรรยาย AI for Work หน้าสไลด์เปรียบเทียบโมเดล AI" width="1400" height="1050" loading="lazy"></div><figcaption class="figcap">AI for Work — เปรียบเทียบโมเดล AI ให้คนทำงานเลือกเครื่องมือให้ตรงกับงาน</figcaption></figure>
+      <figure class="m2 rv d1"><div class="ph"><img src="assets/live-ai-race.jpg" alt="โปสเตอร์ไลฟ์ AI Race 2025" width="1400" height="778" loading="lazy"></div><figcaption class="figcap">Live · AI Race 2025: อัปเดตสมรภูมิ AI จีน–สหรัฐฯ · 8 มิ.ย. 2568</figcaption></figure>
+      <figure class="m3 rv d2"><div class="ph"><img src="assets/stage-demo.jpg" alt="สาธิตใช้ AI สดระหว่างเวิร์กช็อป" width="1200" height="900" loading="lazy"></div><figcaption class="figcap">สาธิตใช้ AI สดกับผู้เข้าร่วมระหว่างเวิร์กช็อป</figcaption></figure>
+      <figure class="m4 rv"><div class="ph"><img src="assets/bookfair-panel.jpg" alt="เวทีเสวนามหกรรมหนังสือระดับชาติ" width="1400" height="1050" loading="lazy"></div><figcaption class="figcap">มหกรรมหนังสือระดับชาติ 2563 · อิมแพ็ค เมืองทองธานี</figcaption></figure>
+      <figure class="m5 rv d1"><div class="ph"><img src="assets/bookfair-speaking.jpg" alt="บรรยายบนเวทีงานหนังสือ" width="1200" height="899" loading="lazy"></div><figcaption class="figcap">Special Talk · AI Tsunami: รับมืออย่างไร เมื่ออนาคตไล่ล่า</figcaption></figure>
+      <figure class="m6 rv d2"><q>อนาคตเป็นของคนที่แปลภาษาระหว่างเทคโนโลยี คน และธุรกิจได้</q><span class="mono">— หลักที่ผมใช้ทุกเวที</span></figure>
+    </div>
+
+    <div class="sub-h"><div class="kicker rv">หนังสือ</div><h2 class="rv d1">สามเล่ม สามช่วงของ <em>การเปลี่ยนแปลง</em></h2>
+    <p class="lede rv">เขียนร่วมกับทีม DinoTech 5.0 จัดพิมพ์โดยสำนักพิมพ์บ้านพระอาทิตย์</p></div>
+    <div class="shelf">
+      <article class="book rv"><div class="cv"><img src="assets/cover-startup.jpg" alt="ปกหนังสือ เจาะอนาคตโลก มองหา Start Up" width="800" height="800" loading="lazy"></div><div class="bd"><div class="yr mono"><b>2563 · 2020</b><span>ร่วมเขียน</span></div><h3>เจาะอนาคตโลก มองหา Start Up</h3><p class="sub">ก้าวสู่ความสำเร็จกับ AI &amp; Robot</p><p class="hr"><b>HR ได้อะไร</b>เห็นว่า AI และหุ่นยนต์เข้าไปเปลี่ยนงานในสุขภาพ การศึกษา และการจ้างงานอย่างไร</p><dl><dt>หน้า</dt><dd>336</dd><dt>ISBN</dt><dd>978-616-536-197-2</dd></dl><a class="more" href="https://www.baanphraathit.com/product/205/เจาะอนาคตโลก-มองหา-start-up" target="_blank" rel="noopener">ดูที่สำนักพิมพ์ ↗</a></div></article>
+      <article class="book rv d1"><div class="cv"><img src="assets/cover-smart-city.jpg" alt="ปกหนังสือ Smart City นวัตกรรมอัจฉริยะ" width="800" height="800" loading="lazy"></div><div class="bd"><div class="yr mono"><b>2564 · 2021</b><span>ร่วมเขียน</span></div><h3>Smart City นวัตกรรมอัจฉริยะ</h3><p class="sub">พลิกเมือง · เปลี่ยนชีวิต</p><p class="hr"><b>HR ได้อะไร</b>ภาพรวมเทคโนโลยีที่จะสร้างงานใหม่ ตั้งแต่ AI, data center, semiconductor ไปจนถึงพลังงาน</p><dl><dt>หน้า</dt><dd>448</dd><dt>ISBN</dt><dd>978-616-536-205-4</dd></dl><a class="more" href="https://www.baanphraathit.com/product/226/smart-city-นวัตกรรมอัจฉริยะ-ฉบับปกอ่อน" target="_blank" rel="noopener">ดูที่สำนักพิมพ์ ↗</a></div></article>
+      <article class="book rv d2"><div class="cv"><img src="assets/poster-great-transformer.jpg" alt="โปสเตอร์เปิดตัวหนังสือ The Great Transformer" width="900" height="1125" loading="lazy" style="object-position:center 30%"></div><div class="bd"><div class="yr mono"><b>2567 · 2024</b><span>ร่วมเขียน</span></div><h3>The Great Transformer</h3><p class="sub">AI เปลี่ยนคน : คนเปลี่ยนโลก</p><p class="hr"><b>HR ได้อะไร</b>AI เปลี่ยนเศรษฐกิจ งาน และการศึกษาอย่างไร พร้อมแนวทางนำ AI เข้าองค์กรและประเด็นจริยธรรม</p><dl><dt>หน้า</dt><dd>320</dd><dt>ISBN</dt><dd>978-616-536-222-1</dd></dl><a class="more" href="https://www.baanphraathit.com/product/275/the-great-transformer-ai-เปลี่ยนคน-คนเปลี่ยนโลก" target="_blank" rel="noopener">ดูที่สำนักพิมพ์ ↗</a></div></article>
+    </div>
+
+    <div class="sub-h"><div class="kicker rv">Keynote</div><h2 class="rv d1">เนื้อหาที่ใช้บรรยายจริง <em>เปิดดูสไลด์ได้</em></h2>
+    <p class="lede rv">แต่ละชุดปรับให้ตรงกับผู้ฟังได้ กดที่ภาพเพื่อดูสไลด์ขนาดใหญ่</p></div>
+    <ol class="kn">
+      <li class="rv"><span class="no">1</span><div><h3>Survival Guide for Job 3.0</h3><span class="mono meta">DinoTech 5.0 · 2025 · 126 สไลด์ · 5 บท</span><p>ทำไมการเลย์ออฟรอบนี้ไม่ใช่แค่เศรษฐกิจขาลง ทักษะหมดอายุเร็วแค่ไหน และองค์กรจะย้ายจากการจ้างตามตำแหน่งไปสู่การจ้างตามทักษะได้อย่างไร</p><span class="chap">ไฮไลต์สำหรับ HR: บทที่ 4 · Corporate + HR Revolution</span><p class="for"><b>เหมาะกับ</b>ผู้บริหาร HR, L&amp;D, ผู้จัดการที่ต้องวางแผนกำลังคน</p></div>
+        <div class="strip"><button><img src="assets/s/sg1.jpg" alt="ปก Survival Guide for Job 3.0" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg54.jpg" alt="บทที่ 4 Corporate + HR Revolution" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg62.jpg" alt="The Missing Middle Job" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg83.jpg" alt="Recruitment to Talent Ecosystem" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg56.jpg" alt="Powerskills: The Skills of Success" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg65.jpg" alt="New kind of job categories" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg86.jpg" alt="Capability Academies" width="960" height="540" loading="lazy"></button><button><img src="assets/s/sg94.jpg" alt="Evaluation and new metric" width="960" height="540" loading="lazy"></button></div></li>
+      <li class="rv"><span class="no">2</span><div><h3>AI for Work</h3><span class="mono meta">DinoTech 5.0 · ก.ย. 2025 · 107 สไลด์</span><p>ใช้ AI กับงานประจำและงานสร้างสรรค์ ตั้งแต่เลือกโมเดลให้ตรงงาน กรอบการเขียน prompt (RTF, PICO, RACE) ไปจนถึง AI agent และการปกป้องข้อมูลสำคัญ</p><p class="for"><b>เหมาะกับ</b>ทีม HR ที่อยากใช้ AI ในงานจริงตั้งแต่สัปดาห์แรก</p></div>
+        <div class="strip"><button><img src="assets/s/aw1.jpg" alt="ปก AI for Work" width="960" height="540" loading="lazy"></button><button><img src="assets/s/aw13.jpg" alt="Professional component: Mental model, Framework, Skills, Tools" width="960" height="540" loading="lazy"></button><button><img src="assets/s/aw21.jpg" alt="AI Model Comparison" width="960" height="540" loading="lazy"></button><button><img src="assets/s/aw33.jpg" alt="Universal Framework" width="960" height="540" loading="lazy"></button></div></li>
+      <li class="rv"><span class="no">3</span><div><h3>The Next Human Skill Economy</h3><span class="mono meta">DinoTech 5.0 Reunion · 2025 · 86 สไลด์</span><p>ทักษะที่มองไม่เห็นเป็นตัวขับเคลื่อนทุกการปฏิวัติอุตสาหกรรมอย่างไร และทำไมเศรษฐกิจถัดไปจะวัดคุณค่าคนด้วยทักษะและความสัมพันธ์ ไม่ใช่วุฒิ</p><p class="for"><b>เหมาะกับ</b>งานประจำปี งานผู้บริหาร และเวทีที่ต้องการภาพใหญ่</p></div>
+        <div class="strip"><button><img src="assets/s/hs1.jpg" alt="ปก Future Skill in New Economy" width="960" height="540" loading="lazy"></button><button><img src="assets/s/hs25.jpg" alt="Skills-Based and Relationship Economy" width="960" height="540" loading="lazy"></button><button><img src="assets/s/hs39.jpg" alt="Changing hiring paradigm" width="960" height="540" loading="lazy"></button><button><img src="assets/s/hs41.jpg" alt="The Adaptive Imperative" width="960" height="540" loading="lazy"></button></div></li>
+      <li class="rv"><span class="no">4</span><div><h3>Re-architecting HR for 2027</h3><span class="mono meta">Future HR Model Roles in the Age of AI · ธ.ค. 2569</span><p>บทบาท HR แบบใหม่ที่กำลังเปิดจริง แผนที่ 19 บทบาทในอนาคต และวิธีแบ่งงานระหว่างคนกับ AI สำหรับทีม HR ในองค์กรขนาดใหญ่</p><p class="for"><b>เหมาะกับ</b>ทีม HR ทั้งฝ่าย และงานสัมมนาประจำปี</p></div>
+        <div class="soon"><span class="mono">ชุดใหม่ · ธันวาคม 2569</span><b>สไลด์จะเปิดหลังเวทีแรก</b><a href="#roles" style="font-size:14.5px;min-height:44px;display:inline-flex;align-items:center">ดูแผนที่บทบาทได้ที่ป้าย 2</a></div></li>
+    </ol>
+    <a class="next" href="#work" style="margin-top:70px"><span class="n">5</span><div><span class="mono">ป้ายสุดท้าย · ประมาณ 1 นาที</span><b>ทำงานด้วยกัน</b><p>เลือกรูปแบบงานที่พอดีกับองค์กร แล้วติดต่อผมได้ทันที</p></div><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= 5 WORK ================= -->
+<section class="page" data-route="work" data-tone="night" data-title="5 · ทำงานด้วยกัน — Kridhakorn Kachenchai">
+  <div class="wrap">
+    <div class="phead">
+      <span class="stop">ป้าย <b>5</b> จาก 5 · ทำงานด้วยกัน</span>
+      <h1 tabindex="-1">เลือกรูปแบบงาน <em>ให้พอดีกับโจทย์</em></h1>
+      <p class="lede">ทุกรูปแบบปรับเนื้อหาตามผู้ฟังได้ ค่าตอบแทนเป็นไปตาม rate card</p>
+      <p class="recline" id="recline" aria-live="polite" data-noedit></p>
+    </div>
+    <div class="fm" id="fm">
+      <div class="f" data-s="1"><span class="tag">แนะนำจากผลประเมินของคุณ</span><span class="mono">Keynote</span><h3>บรรยายหลัก</h3><div class="t">60–90 นาที</div><p>เปิดภาพใหญ่ให้คนทั้งห้องเห็นทิศทางเดียวกัน</p><ul><li>สไลด์ปรับตามองค์กร</li><li>กิจกรรมโหวตในห้อง</li></ul></div>
+      <div class="f" data-s="2"><span class="tag">แนะนำจากผลประเมินของคุณ</span><span class="mono">Workshop</span><h3>ครึ่งวัน</h3><div class="t">3–3.5 ชั่วโมง</div><p>บรรยายสลับลงมือ ให้ทีม HR แยกงานของตัวเองจริง</p><ul><li>Task X-ray ฉบับเต็ม</li><li>สรุปผลหลังงาน</li></ul></div>
+      <div class="f" data-s="0"><span class="tag">แนะนำจากผลประเมินของคุณ</span><span class="mono">Intensive</span><h3>เต็มวัน</h3><div class="t">6 ชั่วโมง</div><p>ใช้ AI กับงาน HR จริง ตั้งแต่ prompt จนถึงขั้นตอนงาน</p><ul><li>แบบฝึกหัดรายทีม</li><li>ชุดเครื่องมือกลับไปใช้</li></ul></div>
+      <div class="f" data-s="3"><span class="tag">แนะนำจากผลประเมินของคุณ</span><span class="mono">In-house</span><h3>โปรแกรมองค์กร</h3><div class="t">2 วันขึ้นไป</div><p>วินิจฉัยองค์กร ออกแบบบทบาทและแผนทักษะร่วมกับทีม</p><ul><li>สัมภาษณ์ก่อนเริ่ม</li><li>แผน 90 วัน</li></ul></div>
+    </div>
+    <div class="journey" style="margin-top:96px">
+      <div>
+        <div class="kicker">ประวัติโดยย่อ</div>
+        <h2 style="font-size:clamp(28px,3.2vw,42px)">เส้นทางที่มา</h2>
+        <p style="color:#d3ccbd;font-size:16px">พื้นฐานแรกคือสัตวแพทยศาสตร์ ซึ่งฝึกการวิเคราะห์จากอาการและข้อมูลที่ไม่ครบ ก่อนย้ายมาทำงานด้านธุรกิจ องค์กร และเทคโนโลยีจนถึงวันนี้</p>
+        <p class="figcap" style="color:var(--on-night-mute);margin-top:16px">การศึกษา: สัตวแพทยศาสตรบัณฑิต จุฬาลงกรณ์มหาวิทยาลัย · ปริญญาโทการจัดการ (การตลาด) CMMU มหาวิทยาลัยมหิดล</p>
+      </div>
+      <ol class="jl">
+        <li><span class="yr">2007–2011</span><div><b>สัตวแพทย์อาวุโส · ดูแลคลินิก 2 แห่ง</b><p>วางแผนการรักษาให้อยู่ในงบของเจ้าของ และดูแลทีมสัตวแพทย์</p></div></li>
+        <li><span class="yr">2012</span><div><b>ปริญญาโทการจัดการ (การตลาด) · CMMU มหิดล</b><p>เน้น Neuromarketing ศึกษาว่าคนตัดสินใจอย่างไร</p></div></li>
+        <li><span class="yr">2013–2019</span><div><b>ที่ปรึกษาธุรกิจ → พัฒนาธุรกิจและองค์กร (BD &amp; OD)</b><p>ปรับกระบวนการเป็นดิจิทัล ทำโครงการเปลี่ยนวัฒนธรรม และช่วยผู้บริหารวางกลยุทธ์</p></div></li>
+        <li><span class="yr">2018–</span><div><b>ร่วมก่อตั้ง DinoTech 5.0</b><p>วิจัยเทรนด์เทคโนโลยี เขียนหนังสือ 3 เล่ม และออกแบบคลาสให้องค์กรหลายอุตสาหกรรม</p></div></li>
+        <li><span class="yr">2019–2020</span><div><b>วิทยากรทักษะศตวรรษที่ 21</b><p>ออกแบบหลักสูตร critical thinking, leadership และ digital skills ให้ลูกค้าองค์กร</p></div></li>
+        <li><span class="yr">2022–2025</span><div><b>AVP · Research Lead, Metaverse &amp; AI · MQDC (Idyllias)</b><p>นำทีม R&amp;D ด้าน AI และเทคโนโลยีเสมือนจริง</p></div></li>
+        <li><span class="yr">2025–</span><div><b>ที่ปรึกษาอิสระด้านงาน คน และ AI · ผู้ก่อตั้ง Craftify Thailand</b><p>ออกแบบการทำงานร่วมกันของคนกับ AI ทั้งในองค์กรและในวงการกีฬา</p></div></li>
+      </ol>
+    </div>
+    <div class="sub-h" style="margin-top:96px"><div class="kicker">ติดต่อ</div><h2>เริ่มจากโจทย์ <em>ขององค์กรคุณ</em></h2>
+      <p class="lede">เล่าโจทย์ขององค์กรให้ฟังสั้น ๆ หรือขอ rate card ผมจะตอบกลับพร้อมรูปแบบงานที่เหมาะที่สุด</p></div>
+    <div class="cgrid">
+      <div><span class="mono">อีเมล</span><b><a href="mailto:ohmvetbox@gmail.com">ohmvetbox@gmail.com</a></b><button class="cp" data-copy="ohmvetbox@gmail.com">คัดลอกอีเมล</button></div>
+      <div><span class="mono">โทรศัพท์</span><b><a href="tel:+66851491580">+66 85 149 1580</a></b><button class="cp" data-copy="+66 85 149 1580">คัดลอกเบอร์</button></div>
+      <div><span class="mono">ที่ตั้ง</span><b>กรุงเทพฯ · บรรยายได้ทั่วประเทศ</b></div>
+    </div>
+    <a class="prev" href="#home" style="margin-top:40px">← กลับไปจุดเริ่มต้น</a>
+    <footer class="foot mono"><span>© 2026 Kridhakorn Kachenchai</span><span>Work &amp; Capability Architect · AI Era</span></footer>
+  </div>
+</section>
+</main>
+<footer class="sitefoot" data-noedit><div class="wrap"><span>นสพ. กฤดากร คเชนทร์ชัย · ohmvetbox@gmail.com · +66 85 149 1580</span>
+  <div class="acts"><button class="fb" type="button" data-pdf hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13h10"/></svg>ดาวน์โหลดโปรไฟล์ PDF</button>
+  <button class="fb" type="button" id="editB" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10.5 2.5l3 3L6 13H3v-3z"/></svg>แก้ไขข้อความ</button></div></div></footer>
+<div class="ebar" id="ebar" role="region" aria-label="แถบแก้ไขข้อความ" hidden><span class="st" id="ebSt" tabindex="-1" aria-live="polite"></span>
+  <button type="button" class="pri" id="ebSave">บันทึกลงเว็บ</button><button type="button" id="ebCopy">คัดลอกการแก้ไข</button><button type="button" id="ebReset">กลับเป็นต้นฉบับ</button><button type="button" id="ebDone">เสร็จ</button></div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="ดูสไลด์" hidden>
+  <button class="x" id="lbX" aria-label="ปิด">×</button>
+  <button class="nv pv" id="lbP" aria-label="สไลด์ก่อนหน้า">←</button>
+  <img id="lbI" alt="">
+  <button class="nv nx" id="lbN" aria-label="สไลด์ถัดไป">→</button>
+  <div class="lc mono" id="lbC"></div>
+</div>
+
+<script>
+/* ============ FLOW-FIELD BACKGROUND ============
+   Hundreds of short strokes, each moving a tiny step. Every ~70 s the field
+   drifts from straight parallel lanes (job boxes, the old paradigm) into one
+   connected organic current (skills and teams that re-form) and back.
+   No single stroke shows the change; the picture only appears when you look at all of them. */
+{
+const cv=document.getElementById('fluid'),ctx=cv.getContext('2d');
+const COL={paper:{ink:'23,21,15',red:'196,54,28',a:.2,ar:.42},night:{ink:'239,233,220',red:'242,164,140',a:.16,ar:.38}};
+const CYCLE=2100,FPS=30,frame=1000/FPS;
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+let rnd=mulberry32(20271222),W=0,H=0,pts=[],T=0,tone='paper',playing=true,last=0,acc=0;
+function spawn(p){p.x=rnd()*W;p.y=rnd()*H;p.life=120+(rnd()*200|0);p.age=0;p.red=rnd()<.1;}
+function seed(){const n=Math.round(Math.min(420,W*H/3200)*(W<700?.6:1));pts=Array.from({length:n},()=>{const p={};spawn(p);p.age=rnd()*p.life|0;return p;});}
+function size(){const d=Math.min(window.devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=Math.round(W*d);cv.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);ctx.lineCap='round';seed();}
+function morph(){const c=(T%CYCLE)/CYCLE,s=.5-.5*Math.cos(c*Math.PI*2);return s*s*(3-2*s);}
+function ang(x,y,m){const t=T*.0025;
+  const lane=Math.sin(y*.021+t*2)*.07;                                   /* ordered lanes */
+  const org=Math.sin(x*.0032+t)*1.6+Math.cos(y*.0041-t*.7)*1.4+Math.sin((x+y)*.0017+t*.5); /* organic current */
+  return lane+(org-lane)*m;}
+function step(){
+  const m=morph(),C=COL[tone];
+  ctx.globalCompositeOperation='destination-out';ctx.fillStyle='rgba(0,0,0,.035)';ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='source-over';ctx.lineWidth=1.3;
+  const a=new Path2D(),r=new Path2D();
+  for(const p of pts){const g=ang(p.x,p.y,m),sp=1.15,nx=p.x+Math.cos(g)*sp,ny=p.y+Math.sin(g)*sp,P=p.red?r:a;
+    P.moveTo(p.x,p.y);P.lineTo(nx,ny);p.x=nx;p.y=ny;
+    if(++p.age>p.life||nx<-10||ny<-10||nx>W+10||ny>H+10)spawn(p);}
+  ctx.strokeStyle=`rgba(${C.ink},${C.a})`;ctx.stroke(a);ctx.strokeStyle=`rgba(${C.red},${C.ar})`;ctx.stroke(r);
+  T++;
+}
+function warm(n){for(let i=0;i<n;i++)step();}
+function tick(ts){requestAnimationFrame(tick);if(!last)last=ts;const dt=Math.min(ts-last,100);last=ts;
+  if(!playing)return;acc+=dt;if(acc<frame)return;acc=0;step();}
+window.anim={durationMs:CYCLE/FPS*1000,
+  seek(p){rnd=mulberry32(20271222);T=Math.round(p*CYCLE);seed();ctx.clearRect(0,0,W,H);warm(160);},
+  play(){playing=true;},pause(){playing=false;if(T<5)warm(220);},render(){},
+  setTone(night,instant){const t=night?'night':'paper';if(t===tone)return;tone=t;ctx.clearRect(0,0,W,H);if(!playing)warm(220);}};
+size();addEventListener('resize',()=>{size();ctx.clearRect(0,0,W,H);if(!playing)warm(220);});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){playing=false;T=Math.round(CYCLE*.35);warm(220);}
+requestAnimationFrame(tick);
+}
+
+/* ============ SITE ============ */
+{
+const STOPS=[
+ {id:'home',n:'0',lbl:'เริ่มต้น',sub:'ผมคือใคร ช่วย HR อะไรได้'},
+ {id:'method',n:'1',lbl:'วิธีคิด',sub:'ถอดรหัส paradigm และคน × AI',time:'2 นาที'},
+ {id:'roles',n:'2',lbl:'แผนที่บทบาท',sub:'19 บทบาท HR แห่งอนาคต',time:'3 นาที'},
+ {id:'checkup',n:'3',lbl:'ประเมินความพร้อม',sub:'องค์กรคุณอยู่ระยะไหน',time:'1 นาที'},
+ {id:'proof',n:'4',lbl:'ผลงาน',sub:'เวที หนังสือ keynote',time:'2 นาที'},
+ {id:'work',n:'5',lbl:'ทำงานด้วยกัน',sub:'รูปแบบงานและติดต่อ',time:'1 นาที'}];
+const store={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+let seen={};try{seen=JSON.parse(store.get('r4e-seen')||'{}')||{};}catch(e){seen={};}
+const rail=document.getElementById('rail'),fill=document.getElementById('fill'),sheetL=document.getElementById('sheetL');
+rail.insertAdjacentHTML('beforeend',STOPS.map(s=>`<li><a href="#${s.id}" data-r="${s.id}"><span class="dot">${s.n==='0'?'●':s.n}</span><span class="lbl">${s.lbl}</span></a></li>`).join(''));
+sheetL.innerHTML=STOPS.map(s=>`<li><a href="#${s.id}" data-r="${s.id}"><span class="mono">${s.n==='0'?'เริ่ม':'ป้าย '+s.n}</span><span>${s.lbl}<small>${s.sub}</small></span></a></li>`).join('');
+document.getElementById('map').innerHTML=STOPS.slice(1).map((s,i)=>`<li class="rv${i?' d'+Math.min(i,3):''}"><a href="#${s.id}"><span class="pin">${s.n}</span><span class="card"><b>${s.lbl}</b><p>${s.sub}</p><span class="mono">ป้าย ${s.n} · ${s.time}</span></span></a></li>`).join('');
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+function observe(scope){scope.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));}
+
+/* router */
+const pages=[...document.querySelectorAll('.page')],menuB=document.getElementById('menuB'),sheet=document.getElementById('sheet');
+function route(first){
+  let id=location.hash.slice(1); if(id==='xray')id='roles'; if(!pages.some(p=>p.dataset.route===id))id='home';
+  const idx=STOPS.findIndex(s=>s.id===id);
+  pages.forEach(p=>{const on=p.dataset.route===id;p.classList.toggle('on',on);p.hidden=!on;});
+  const pg=pages.find(p=>p.dataset.route===id),night=pg.dataset.tone==='night';
+  document.body.dataset.tone=night?'night':'paper'; window.anim.setTone(night,first);
+  document.title=pg.dataset.title;
+  seen[id]=1;store.set('r4e-seen',JSON.stringify(seen));
+  document.querySelectorAll('[data-r]').forEach(a=>{const r=a.dataset.r;if(r===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');a.classList.toggle('seen',!!seen[r]&&r!==id);});
+  const lis=rail.querySelectorAll('li');if(lis.length){const a=lis[0].getBoundingClientRect(),b=lis[idx].getBoundingClientRect();fill.style.width=Math.max(0,b.left-a.left)+'px';}
+  document.getElementById('menuT').textContent=idx?`ป้าย ${idx}/5`:'เส้นทาง';
+  sheet.classList.remove('open');menuB.setAttribute('aria-expanded','false');
+  if(!first){window.scrollTo(0,0);const h=pg.querySelector('h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+  observe(pg);
+  if(id==='work')showRec();
+}
+addEventListener('hashchange',()=>route(false));
+addEventListener('resize',()=>route(true));
+menuB.onclick=()=>{const o=!sheet.classList.contains('open');sheet.classList.toggle('open',o);menuB.setAttribute('aria-expanded',o);};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open')){sheet.classList.remove('open');menuB.setAttribute('aria-expanded','false');menuB.focus();}});
+
+/* motion toggle (WCAG 2.2.2) */
+const mB=document.getElementById('motionB'),mI=document.getElementById('motionI'),mT=document.getElementById('motionT');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function setMotion(on){on?window.anim.play():window.anim.pause();mB.setAttribute('aria-pressed',!on);
+  mI.innerHTML=on?'<rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/>':'<path d="M4 2l10 6-10 6z"/>';
+  mT.textContent=on?'หยุดพื้นหลังเคลื่อนไหว':'เล่นพื้นหลังเคลื่อนไหว';mB.title=mT.textContent;}
+setMotion(!(reduce||store.get('r4e-motion')==='off'));
+mB.onclick=()=>{const on=mB.getAttribute('aria-pressed')==='true';setMotion(on);store.set('r4e-motion',on?'on':'off');};
+
+/* ---------- Checkup ---------- */
+const QS=[
+ ['องค์กรของคุณคัดคนเข้าทำงานด้วยอะไรเป็นหลัก',['วุฒิการศึกษาและจำนวนปีประสบการณ์','ประสบการณ์ บวกแบบทดสอบในบางตำแหน่ง','ทักษะที่พิสูจน์ได้ด้วยงานหรือแบบทดสอบจริง']],
+ ['เมื่อมีเครื่องมือ AI ใหม่เข้ามา เกิดอะไรขึ้น',['ฝ่าย IT เลือกแล้วแจ้ง HR ทีหลัง','HR ร่วมทดลองกับบางทีม','HR ออกแบบงานใหม่ก่อน แล้วค่อยเลือกเครื่องมือ']],
+ ['ข้อมูลทักษะของพนักงานอยู่ที่ไหน',['ยังไม่มีการเก็บ','มีในไฟล์ของบางแผนก','มี skill map กลางที่อัปเดตสม่ำเสมอ']],
+ ['พนักงานย้ายไปช่วยงานข้ามทีมได้แค่ไหน',['แทบไม่เกิดขึ้น','ทำได้ แต่ต้องผ่านขั้นตอนนาน','มีตลาดงานภายในให้คนอาสาไปทำโปรเจกต์']],
+ ['คุณวัดผลงานพัฒนาคนด้วยอะไร',['จำนวนชั่วโมงอบรมต่อคน','ความพึงพอใจและคะแนนทดสอบหลังเรียน','เวลาที่ใช้จนคนทำงานใหม่ได้จริง (time-to-competency)']]];
+const RX=[
+ {s:1,h:'Job-centric HR',d:'องค์กรยังมองคนผ่านตำแหน่งและวุฒิ เมื่อ AI เข้ามา งานจะเปลี่ยนเร็วกว่าที่ระบบ HR ตามทัน',m:'Keynote Survival Guide for Job 3.0 ให้ผู้บริหารและ HR เห็นภาพตรงกันว่าทำไมต้องเปลี่ยนตอนนี้',f:'เลือก 1 หน่วยงาน แล้วทำรายการงานทั้งหมดของทีมนั้น เป็นข้อมูลชุดแรกสำหรับแยกงานคนกับ AI'},
+ {s:2,h:'Skill-aware HR',d:'มีความตั้งใจและเริ่มมีข้อมูลบางส่วน แต่ยังทำเป็นโครงการแยกกัน ทักษะ งาน และเครื่องมือยังไม่เชื่อมกัน',m:'Workshop ครึ่งวัน Task X-ray ให้ทีม HR แยกงานของตำแหน่งหลักจริง และตกลงกันว่าจะเริ่มที่ไหน',f:'ทำ skill map ของ 2–3 ตำแหน่งที่ได้รับผลจาก AI มากที่สุด แล้วตั้งตัวชี้วัด time-to-competency'},
+ {s:3,h:'Systemic HR',d:'องค์กรเริ่มออกแบบงาน ทักษะ และ AI ร่วมกันแล้ว ความเสี่ยงต่อไปคือคนล้าและวัฒนธรรมปฏิเสธการเปลี่ยนแปลง',m:'โปรแกรม In-house วินิจฉัยองค์กร ออกแบบบทบาท HR แบบใหม่ และวางระบบเฝ้าระวังแรงต้าน',f:'ตั้งตัวชี้วัดสุขภาพองค์กรที่ติดตามทุกเดือน เช่น การย้ายงานภายใน ความล้า และคนเก่งที่ลาออก'}];
+let ans=[],qi=0;const fb=document.getElementById('formB'),qn=document.getElementById('qn'),stg=document.querySelectorAll('#stages li');
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+function dotsEl(k){const d=el('div','dots');for(let i=0;i<5;i++)d.appendChild(el('i',i<=k?'on':''));return d;}
+function showQ(focus){
+  qn.textContent=`${qi+1} / 5`;fb.textContent='';fb.appendChild(dotsEl(qi));
+  const w=el('div','q rx');w.appendChild(el('span','mono','คำถามที่ '+(qi+1)));const h=el('h3',null,QS[qi][0]);h.tabIndex=-1;w.appendChild(h);
+  const o=el('div','opts');o.setAttribute('role','group');o.setAttribute('aria-label','ตัวเลือก');
+  QS[qi][1].forEach((t,i)=>{const b=el('button','opt');b.setAttribute('aria-pressed',ans[qi]===i);b.appendChild(el('span',null,'ABC'[i]));b.appendChild(document.createTextNode(t));
+    b.onclick=()=>{ans[qi]=i;b.setAttribute('aria-pressed','true');setTimeout(()=>{if(qi<4){qi++;showQ(true);}else showRx();},240);};o.appendChild(b);});
+  w.appendChild(o);const f=el('div','form-f');const bk=el('button','back','← ข้อก่อนหน้า');bk.disabled=qi===0;bk.onclick=()=>{if(qi>0){qi--;showQ(true);}};
+  f.appendChild(bk);f.appendChild(el('span','mono','เลือกหนึ่งข้อ'));w.appendChild(f);fb.appendChild(w);
+  if(focus)h.focus();
+}
+function showRx(){
+  const sc=ans.reduce((a,b)=>a+b,0),r=sc<=3?RX[0]:sc<=7?RX[1]:RX[2];
+  qn.textContent='ผลประเมิน';stg.forEach(li=>li.classList.toggle('hit',+li.dataset.s===r.s));store.set('r4e-stage',String(r.s));
+  fb.textContent='';fb.appendChild(dotsEl(4));const w=el('div','rx');w.appendChild(el('span','stamp',`ระยะ ${r.s} / 3`));
+  const h=el('h3',null,r.h);h.tabIndex=-1;w.appendChild(h);w.appendChild(el('div','score',`คะแนน ${sc} / 10`));
+  const dl=el('dl');[['ภาพรวม',r.d],['รูปแบบที่แนะนำ',r.m],['90 วันแรก',r.f]].forEach(([a,b])=>{dl.appendChild(el('dt',null,a));dl.appendChild(el('dd',null,b));});w.appendChild(dl);
+  const bt=el('div','btns');const go=el('a','btn solid','ดูรูปแบบงานที่เหมาะ →');go.href='#work';
+  const cp=el('button','btn line','คัดลอกผล');cp.onclick=()=>copy(`ผลประเมินความพร้อม HR 2027: ระยะ ${r.s} · ${r.h} (คะแนน ${sc}/10)\nภาพรวม: ${r.d}\nรูปแบบที่แนะนำ: ${r.m}\n90 วันแรก: ${r.f}`,cp);
+  const ag=el('button','btn line','ทำใหม่');ag.onclick=()=>{ans=[];qi=0;stg.forEach(li=>li.classList.remove('hit'));showQ(true);};
+  bt.append(go,cp,ag);w.appendChild(bt);w.appendChild(el('p','note','แบบประเมินนี้ใช้เปิดบทสนทนา ไม่ได้เป็นการวัดผลมาตรฐาน'));fb.appendChild(w);h.focus();
+}
+showQ(false);
+
+/* ---------- Work: recommendation from checkup ---------- */
+const NAMES={1:'บรรยายหลัก (Keynote)',2:'Workshop ครึ่งวัน',3:'โปรแกรมองค์กร (In-house)'};
+function showRec(){const s=store.get('r4e-stage');document.querySelectorAll('.f').forEach(f=>f.classList.toggle('rec',!!s&&f.dataset.s===s));
+  document.getElementById('recline').textContent=s?`จากผลประเมินของคุณ (ระยะ ${s}) รูปแบบที่น่าจะพอดีคือ ${NAMES[s]}`:'ยังไม่ได้ทำแบบประเมิน? ลองที่ป้าย 3 ก่อน จะช่วยเลือกรูปแบบงานได้ง่ายขึ้น';}
+
+/* ---------- copy ---------- */
+function copy(text,btn){const old=btn.textContent;const done=ok=>{btn.textContent=ok?'คัดลอกแล้ว ✓':'คัดลอกไม่ได้ · เลือกข้อความแทน';setTimeout(()=>btn.textContent=old,1800);};
+  try{navigator.clipboard.writeText(text).then(()=>done(true),()=>done(false));}catch(e){done(false);}}
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copy(b.dataset.copy,b));
+
+/* ---------- lightbox with focus trap ---------- */
+const lb=document.getElementById('lb'),lbI=document.getElementById('lbI'),lbC=document.getElementById('lbC'),mainEl=document.getElementById('content'),topEl=document.querySelector('.top');
+let gal=[],gi=0,lastB=null;
+function lbShow(){const im=gal[gi].querySelector('img');lbI.src=im.src;lbI.alt=im.alt;lbC.textContent=`${im.alt} · ${gi+1} / ${gal.length}`;}
+document.querySelectorAll('.strip,.film').forEach(s=>{const bs=[...s.querySelectorAll('button')];bs.forEach((b,i)=>{b.setAttribute('aria-label','ดูสไลด์: '+b.querySelector('img').alt);
+  b.onclick=()=>{gal=bs;gi=i;lastB=b;lbShow();lb.hidden=false;lb.classList.add('open');mainEl.inert=true;topEl.inert=true;document.getElementById('lbX').focus();};});});
+function lbClose(){lb.classList.remove('open');lb.hidden=true;mainEl.inert=false;topEl.inert=false;if(lastB)lastB.focus();}
+document.getElementById('lbX').onclick=lbClose;
+document.getElementById('lbP').onclick=()=>{gi=(gi-1+gal.length)%gal.length;lbShow();};
+document.getElementById('lbN').onclick=()=>{gi=(gi+1)%gal.length;lbShow();};
+lb.onclick=e=>{if(e.target===lb)lbClose();};
+document.addEventListener('keydown',e=>{if(lb.hidden)return;
+  if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')document.getElementById('lbP').click();if(e.key==='ArrowRight')document.getElementById('lbN').click();
+  if(e.key==='Tab'){const f=[...lb.querySelectorAll('button')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}}});
+
+route(true);
+}
+</script>
+<script src="assets/roles.js"></script>
+<script>
+/* ---------- Role map (19 future HR roles) ---------- */
+{
+const D=window.HRD,svg=document.getElementById('rmSvg'),side=document.getElementById('rmSide'),sel=document.getElementById('rmSel');
+const NS='http://www.w3.org/2000/svg',AI={New:['✦','งานใหม่'],Augment:['◐','AI ช่วย'],'Human-keep':['●','คนต้องทำเอง']};
+const QN={I:'Organizational Systems',II:'Strategic Enablement',III:'Workforce Experience',IV:'Functional Systems'};
+const NOW=[['all','ยังไม่เลือก',[]],['hrbp','HRBP',[1,7,18]],['ld','L&D · OD · Change',[2,12,13,21,28,57,62]],['coe','CoE · Talent · C&B',[8,38,39,43,44,46,61,67,70]],
+ ['hris','HRIS · Analytics · Shared Services',[15,22,27,32,33,54]],['er','ER · HR Ops',[14,72,73]],['chro','CHRO',[0]],['comms','Engagement · Comms',[50,51]]];
+const FIRMS=['ทั้งหมด','Wowledge','McKinsey','PwC','Deloitte','Gartner'];
+const X0=80,X1=930,Y0=70,Y1=900,px=x=>X0+x*(X1-X0),py=y=>Y0+y*(Y1-Y0),CX=(X0+X1)/2,CY=(Y0+Y1)/2;
+let cur=0,now='all',firm='ทั้งหมด';
+const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+const h=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
+/* frame */
+mk('line',{x1:CX,y1:Y0-20,x2:CX,y2:Y1+20,class:'ax'},svg);mk('line',{x1:X0-20,y1:CY,x2:X1+20,y2:CY,class:'ax'},svg);
+[[CX,Y0-36,'middle','ธุรกิจ · BUSINESS'],[CX,Y1+52,'middle','ภายใน HR · INTERNAL HR'],[X0-24,CY-14,'start','คน & ความสัมพันธ์'],[X1+24,CY-14,'end','เทคนิค & ระบบ']].forEach(([x,y,a,t])=>{mk('text',{x,y,'text-anchor':a,class:'axl'},svg).textContent=t;});
+[['II',CX-22,CY-22,'end'],['I',CX+22,CY-22,'start'],['III',CX-22,CY+44,'end'],['IV',CX+22,CY+44,'start']].forEach(([q,x,y,a])=>{
+  mk('text',{x,y:y-22,'text-anchor':a,class:'qn'},svg).textContent='Q'+q;mk('text',{x,y,'text-anchor':a,class:'ql'},svg).textContent=QN[q];});
+const paths=mk('g',{},svg),dots=mk('g',{},svg),you=mk('g',{class:'you',style:'display:none'},svg);
+mk('circle',{cx:CX,cy:CY,r:30},you);mk('text',{x:CX,y:CY+5,'text-anchor':'middle'},you).textContent='คุณ';
+/* label nudges for crowded corners */
+const NUDGE={R01:[-16,-18,'end'],R05:[0,26,'end'],R04:[18,24,'start'],R15:[18,-14,'start'],R08:[-16,-16,'end'],R19:[18,-14,'start']};
+const G=D.roles.map((r,i)=>{const [x,y]=D.pos[r[0]],g=mk('g',{class:'rdot',tabindex:0,role:'button','aria-label':`${r[1]} · ${D.th[r[0]]}`},dots);
+  const X=px(x),Y=py(y);mk('circle',{cx:X,cy:Y,r:26,class:'rhit'},g);mk('circle',{cx:X,cy:Y,r:22,class:'rg'},g);mk('circle',{cx:X,cy:Y,r:9,class:'dt'},g);
+  const n=NUDGE[r[0]],right=x>.7,dx=n?n[0]:(right?-18:18),dy=n?n[1]:6;
+  mk('text',{x:X+dx,y:Y+dy,'text-anchor':n?n[2]:(right?'end':'start')},g).textContent=r[1];
+  g.onclick=()=>pick(i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i);}};return g;});
+/* select fallback */
+['I','II','III','IV'].forEach(q=>{const og=h('optgroup');og.label='Q'+q+' · '+QN[q];D.roles.forEach((r,i)=>{if(r[2]===q){const o=h('option',null,r[1]+' · '+D.th[r[0]]);o.value=i;og.appendChild(o);}});sel.appendChild(og);});
+sel.onchange=()=>pick(+sel.value);
+/* pickers */
+function pills(box,list,get,set,cls){list.forEach(([k,lab])=>{const b=h('button','pk'+(cls?' '+cls:''),lab);b.type='button';b.dataset.k=k;b.onclick=()=>{set(k);sync();};box.appendChild(b);});
+  return()=>box.querySelectorAll('.pk').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===get()));}
+const sNow=pills(document.getElementById('pkNow'),NOW.map(n=>[n[0],n[1]]),()=>now,k=>{now=k;const r=reach();if(r.length&&!r.includes(cur))cur=r[0];},'now');
+const sFirm=pills(document.getElementById('pkFirm'),FIRMS.map(f=>[f,f]),()=>firm,k=>firm=k);
+function reach(){const g=NOW.find(n=>n[0]===now)[2];return[...new Set(D.feeds.filter(f=>g.includes(f[0])).map(f=>f[1]))];}
+function pick(i){cur=i;sync();}
+function sync(){
+  sNow();sFirm();sel.value=cur;const R=reach();
+  G.forEach((g,i)=>{const r=D.roles[i];g.classList.toggle('sel',i===cur);g.classList.toggle('reach',R.includes(i));
+    g.classList.toggle('dim',(firm!=='ทั้งหมด'&&r[3]!==firm)||(now!=='all'&&!R.includes(i)&&i!==cur));g.setAttribute('aria-pressed',i===cur);});
+  paths.textContent='';you.style.display=R.length?'':'none';
+  R.forEach(i=>{const [x,y]=D.pos[D.roles[i][0]],X=px(x),Y=py(y),mx=(CX+X)/2+(Y-CY)*.18,my=(CY+Y)/2-(X-CX)*.18;
+    mk('path',{d:`M${CX},${CY} Q${mx},${my} ${X},${Y}`,class:'path'},paths);});
+  panel(R);
+}
+function panel(R){
+  const r=D.roles[cur],id=r[0];side.textContent='';
+  if(now!=='all'){const g=NOW.find(n=>n[0]===now),b=h('div','reachb');
+    b.appendChild(h('b',null,`จากสาย ${g[1]} ไปได้ ${R.length} บทบาท`));b.appendChild(h('div',null,'นับจากตำแหน่งต้นทางที่รายงานระบุว่าเป็นที่มาของบทบาทนั้น'));
+    const c=h('div','cps');R.forEach(i=>{const x=h('button','rc',D.roles[i][1]);x.type='button';if(i===cur)x.style.borderColor='var(--red-on-dark)';x.onclick=()=>pick(i);c.appendChild(x);});b.appendChild(c);side.appendChild(b);}
+  side.appendChild(h('span','mono',`Q${r[2]} · ${QN[r[2]]}`));side.appendChild(h('h3',null,r[1]));side.appendChild(h('div','thn',D.th[id]));
+  side.appendChild(h('p','sum',D.sum[id]));
+  const tg=h('div','tagrow');[`ที่มา ${r[3]}`,`evidence ${r[4]}`,id].forEach(t=>tg.appendChild(h('span','tg',t)));side.appendChild(tg);
+  const T=D.tasks.filter(t=>t[1]===cur),cnt={New:0,Augment:0,'Human-keep':0};T.forEach(t=>cnt[t[3]]++);
+  const h4=h('h4');h4.appendChild(h('span',null,`งาน ${T.length} ชิ้น`));h4.appendChild(h('span',null,`✦ ${cnt.New} · ◐ ${cnt.Augment} · ● ${cnt['Human-keep']}`));side.appendChild(h4);
+  const mix=h('div','mix');mix.setAttribute('aria-hidden','true');[['New','var(--red-on-dark)'],['Augment','#6f6a5f'],['Human-keep','var(--on-night)']].forEach(([k,c])=>{const i=h('i');i.style.width=cnt[k]/T.length*100+'%';i.style.background=c;mix.appendChild(i);});side.appendChild(mix);
+  const ul=h('ul','tl');T.forEach(t=>{const li=h('li');li.dataset.m=t[3];const s=h('span',null,AI[t[3]][0]);s.title=AI[t[3]][1];s.setAttribute('aria-label',AI[t[3]][1]);li.appendChild(s);
+    const d=h('div',null,t[2]);d.appendChild(h('small',null,AI[t[3]][1]+' · มาจาก '+t[4]));li.appendChild(d);ul.appendChild(li);});side.appendChild(ul);
+  const cs=[...new Set(T.map(t=>t[5]))];side.appendChild(h('h4',null,'สมรรถนะหลัก'));const c1=h('div','cps');cs.forEach(c=>c1.appendChild(h('span','rc',D.comps[c])));side.appendChild(c1);
+  const src=D.feeds.filter(f=>f[1]===cur).map(f=>f[0]),inH=src.filter(s=>D.srcs[s][1]),outH=src.filter(s=>!D.srcs[s][1]);
+  const h4b=h('h4');h4b.appendChild(h('span',null,'คนมาจากตำแหน่งไหน'));h4b.appendChild(h('span',null,`ใน HR ${inH.length} · นอก HR ${outH.length}`));side.appendChild(h4b);
+  const c2=h('div','cps');inH.forEach(s=>c2.appendChild(h('span','rc',D.srcs[s][0])));outH.forEach(s=>{const e=h('span','rc out',D.srcs[s][0]);e.title='นอก HR';c2.appendChild(e);});side.appendChild(c2);
+  if(outH.length)side.appendChild(h('p','src','กรอบเส้นประ = ตำแหน่งนอกสาย HR'));
+}
+pick(0);
+}
+
+/* ---------- Text editing (owner) + PDF export ---------- */
+{
+const $=id=>document.getElementById(id);
+const toast=(msg,ms)=>{const t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(toast.k);if(ms!==0)toast.k=setTimeout(()=>t.hidden=true,ms||4200);};
+const LS={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,v);}catch(e){}},del(k){try{localStorage.removeItem(k);}catch(e){}}};
+const DRAFT='r4e-edits-draft';
+
+/* 1 · give every visible text block a stable key, on the pristine page */
+const SKIP='script,style,svg,button,select,option,textarea,[data-noedit]';
+const E=[];
+document.querySelectorAll('.page').forEach(pg=>{let n=0;
+  const walk=el=>{for(const c of el.children){if(c.matches(SKIP))continue;
+    const own=[...c.childNodes].some(x=>x.nodeType===3&&x.nodeValue.trim());
+    if(own){c.dataset.e=pg.dataset.route+'.'+(n++);E.push({el:c,o:c.textContent.trim(),h0:c.innerHTML});}else walk(c);}};
+  walk(pg);});
+const byKey=Object.fromEntries(E.map(x=>[x.el.dataset.e,x]));
+
+/* 2 · sanitise: keep only em / b / strong / br, no attributes */
+const OK=new Set(['EM','B','STRONG','BR']);
+function clean(html){const t=document.createElement('template');t.innerHTML=html;
+  const fix=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===1){if(OK.has(c.tagName)){[...c.attributes].forEach(a=>c.removeAttribute(a.name));fix(c);}else{fix(c);c.replaceWith(...c.childNodes);}}else if(c.nodeType!==3)c.remove();});};
+  fix(t.content);return t.innerHTML.replace(/&nbsp;/g,' ').trim();}
+function apply(map){let k=0;if(!map)return 0;for(const key in map){const x=byKey[key],v=map[key];if(!x||!v||typeof v.h!=='string')continue;
+  if(v.o!==x.o)continue;x.el.innerHTML=clean(v.h);k++;}return k;}
+function collect(){const out={};E.forEach(x=>{const now=clean(x.el.innerHTML);if(now!==clean(x.h0))out[x.el.dataset.e]={o:x.o,h:now};});return out;}
+
+/* 3 · load saved edits (edits.json in the artifact), then this browser's unsaved draft */
+let draft=null;try{draft=JSON.parse(LS.get(DRAFT)||'null');}catch(e){}
+fetch('edits.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{
+  apply(j&&j.edits);if(draft&&draft.edits&&Object.keys(draft.edits).length){apply(draft.edits);}});
+
+/* 4 · edit mode */
+const bar=$('ebar'),st=$('ebSt');let editing=false,art=null,readOnly=false;
+const artP=window.claude&&claude.use?claude.use('artifact').catch(()=>null):Promise.resolve(null);
+function count(){return Object.keys(collect()).length;}
+function mark(){E.forEach(x=>x.el.classList.toggle('chg',clean(x.el.innerHTML)!==clean(x.h0)));}
+function status(msg){const n=count();st.textContent=msg||(n?`แก้ไขแล้ว ${n} จุด · ยังไม่ได้บันทึกลงเว็บ`:'คลิกข้อความที่มีกรอบเส้นประเพื่อแก้ไข');}
+let saveT=0;
+function onInput(){clearTimeout(saveT);saveT=setTimeout(()=>{LS.set(DRAFT,JSON.stringify({edits:collect()}));mark();status();},500);}
+function setEditing(on){editing=on;document.body.classList.toggle('editing',on);bar.hidden=!on;
+  E.forEach(x=>{if(on){x.el.contentEditable='true';x.el.spellcheck=false;}else x.el.removeAttribute('contenteditable');});
+  if(on){mark();status();$('ebSave').hidden=readOnly;st.focus?.();}else{E.forEach(x=>x.el.classList.remove('chg'));}
+  $('editB').setAttribute('aria-pressed',on);}
+document.addEventListener('input',e=>{if(editing&&e.target.closest('[data-e]'))onInput();});
+document.addEventListener('paste',e=>{if(!editing||!e.target.closest('[data-e]'))return;e.preventDefault();
+  const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t);});
+document.addEventListener('click',e=>{if(editing&&e.target.closest('.page a')&&e.target.closest('[data-e]'))e.preventDefault();},true);
+$('editB').onclick=()=>setEditing(!editing);
+$('ebDone').onclick=()=>setEditing(false);
+$('ebCopy').onclick=()=>{const txt=JSON.stringify({v:1,edits:collect()},null,1);
+  try{navigator.clipboard.writeText(txt).then(()=>status('คัดลอกการแก้ไขแล้ว ส่งให้ Claude เพื่อใส่ในเว็บได้'),()=>status('คัดลอกไม่ได้ในเบราว์เซอร์นี้'));}catch(e){status('คัดลอกไม่ได้ในเบราว์เซอร์นี้');}};
+$('ebReset').onclick=()=>{E.forEach(x=>x.el.innerHTML=x.h0);LS.del(DRAFT);mark();status('กลับเป็นข้อความต้นฉบับแล้ว กด "บันทึกลงเว็บ" ถ้าต้องการให้ทุกคนเห็นแบบนี้');};
+$('ebSave').onclick=async()=>{
+  const b=$('ebSave');b.disabled=true;status('กำลังบันทึกลงเว็บ…');
+  art=art||await artP;
+  if(!art){b.disabled=false;status('มุมมองนี้บันทึกลงเว็บไม่ได้ การแก้ไขเก็บไว้ในเบราว์เซอร์นี้แล้ว');return;}
+  try{await art.publish({'edits.json':{content:JSON.stringify({v:1,updated:new Date().toISOString(),edits:collect()}),contentType:'application/json'}});
+    LS.del(DRAFT);E.forEach(x=>x.h0=x.h0);status('บันทึกแล้ว · ทุกคนที่เปิดลิงก์จะเห็นข้อความใหม่');}
+  catch(err){const c=err&&err.code;
+    if(c==='conflict')status('มีเวอร์ชันใหม่กว่า หน้าจะโหลดใหม่ การแก้ไขยังอยู่ในเบราว์เซอร์นี้');
+    else if(c==='not_writer'||c==='not_granted'||c==='capability_disabled'||c==='not_declared'||c==='consent_required'){readOnly=true;b.hidden=true;
+      status('บันทึกลงเว็บไม่ได้ในมุมมองนี้ (เช่น หลังแชร์ลิงก์เป็นสาธารณะ) การแก้ไขเก็บในเบราว์เซอร์นี้ กด "คัดลอกการแก้ไข" แล้วส่งให้ Claude ได้');}
+    else status('บันทึกไม่สำเร็จ ลองอีกครั้งภายหลัง การแก้ไขยังอยู่ในเบราว์เซอร์นี้');}
+  b.disabled=false;};
+
+/* 5 · PDF export */
+const pdfBs=[...document.querySelectorAll('[data-pdf]')];
+const dlP=window.claude&&claude.use?claude.use('downloads').catch(()=>null):Promise.resolve(null);
+dlP.then(d=>{if(d)pdfBs.forEach(b=>b.hidden=false);});
+const load=src=>new Promise((ok,no)=>{if(document.querySelector(`script[src="${src}"]`))return ok();const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s);});
+async function buildPDF(onStep){
+  await load('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');
+  await load('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
+  await document.fonts.ready;
+  const wide=innerWidth>=1000,Wpx=wide?1240:780,stage=document.createElement('div');stage.id='pdfStage';stage.style.width=Wpx+'px';document.body.appendChild(stage);
+  const pdf=new window.jspdf.jsPDF({unit:'mm',format:'a4',compress:true});let first=true;
+  const pages=[...document.querySelectorAll('main .page')];
+  try{for(let i=0;i<pages.length;i++){const src=pages[i];onStep&&onStep(i+1,pages.length);
+    const c=src.cloneNode(true);c.hidden=false;c.classList.add('on');c.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));
+    c.querySelectorAll('[contenteditable]').forEach(x=>x.removeAttribute('contenteditable'));c.querySelectorAll('.chg').forEach(x=>x.classList.remove('chg'));
+    c.querySelectorAll('a.next,.btns').forEach(x=>x.remove());stage.textContent='';stage.appendChild(c);
+    const night=src.dataset.tone==='night',bg=night?'#14130f':'#f2ede3';
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    const cv=await html2canvas(c,{scale:1.5,backgroundColor:bg,logging:false,useCORS:true,windowWidth:Math.max(innerWidth,Wpx),
+      onclone:doc=>{doc.body.dataset.tone=night?'night':'paper';const t=doc.getElementById('pdfStage');if(!t)return;
+        t.querySelectorAll('.hero .photo').forEach(x=>x.remove());
+        t.querySelectorAll('img').forEach(im=>{const cs=doc.defaultView.getComputedStyle(im),fit=cs.objectFit;if(fit!=='cover'&&fit!=='contain')return;
+          const r=im.getBoundingClientRect(),d=doc.createElement('div');d.className=im.className;
+          d.style.cssText=`display:block;width:${r.width}px;height:${r.height}px;background:url("${im.currentSrc||im.src}") ${cs.objectPosition}/${fit} no-repeat;${cs.border?'':''}`;
+          d.style.aspectRatio='auto';im.replaceWith(d);});}});
+    const cw=cv.width,ph=Math.floor(cw*297/210),cx=cv.getContext('2d',{willReadFrequently:true});
+    const bgv=night?[20,19,15]:[242,237,227];
+    const quiet=y=>{const d=cx.getImageData(0,y,cw,1).data;for(let k=0;k<d.length;k+=16){if(Math.abs(d[k]-bgv[0])+Math.abs(d[k+1]-bgv[1])+Math.abs(d[k+2]-bgv[2])>40)return false;}return true;};
+    let y=0;while(y<cv.height-4){let end=Math.min(y+ph,cv.height);
+      if(end<cv.height){for(let t=end;t>end-ph*.3;t-=2){if(quiet(t)){end=t;break;}}}
+      const s=document.createElement('canvas');s.width=cw;s.height=ph;const sx=s.getContext('2d');sx.fillStyle=bg;sx.fillRect(0,0,cw,ph);sx.drawImage(cv,0,y,cw,end-y,0,0,cw,end-y);
+      if(!first)pdf.addPage();first=false;pdf.addImage(s.toDataURL('image/jpeg',.86),'JPEG',0,0,210,297);y=end;}
+  }}finally{stage.remove();}
+  return pdf.output('blob');}
+window.__buildPDF=buildPDF;
+pdfBs.forEach(b=>b.onclick=async()=>{const d=await dlP;if(!d){toast('มุมมองนี้ดาวน์โหลดไฟล์ไม่ได้');return;}
+  pdfBs.forEach(x=>x.disabled=true);
+  try{const blob=await buildPDF((i,n)=>toast(`กำลังสร้าง PDF · หน้า ${i} / ${n}`,0));toast('PDF พร้อมแล้ว · ยืนยันการดาวน์โหลด',0);
+    await d.save({filename:'Kridhakorn Kachenchai - Profile.pdf',data:blob});toast('ดาวน์โหลด PDF แล้ว');}
+  catch(err){const c=err&&err.code;toast(c==='declined'?'ยกเลิกการดาวน์โหลดแล้ว':c==='rate_limited'?'มีหน้าต่างดาวน์โหลดเปิดอยู่ ลองใหม่อีกครั้ง':'สร้าง PDF ไม่สำเร็จ ลองอีกครั้ง');}
+  finally{pdfBs.forEach(x=>x.disabled=false);}});
+}
+
+</script>
+</body>
+</html>
